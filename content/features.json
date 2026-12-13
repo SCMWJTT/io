@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "slug": "return-of-the-scarlet-ibis",
+    "title": "Return of the Scarlet Ibis",
+    "photos": [
+      "CABS-00001",
+      "CABS-00002",
+      "CABS-00003",
+      "CABS-00004",
+      "CABS-00005",
+      "CABS-00006",
+      "CABS-00007",
+      "CABS-00008",
+      "CABS-00009",
+      "CABS-00010",
+      "CABS-00011",
+      "CABS-00012",
+      "CABS-00013",
+      "CABS-00014",
+      "CABS-00015",
+      "CABS-00016"
+    ],
+    "series": "SER-000009",
+    "part": "p13",
+    "key": [
+      "CABS-00006",
+      "CABS-00010",
+      "CABS-00015"
+    ],
+    "roles": {
+      "CABS-00001": "supporting",
+      "CABS-00002": "supporting",
+      "CABS-00003": "supporting",
+      "CABS-00004": "supporting",
+      "CABS-00005": "supporting",
+      "CABS-00006": "key",
+      "CABS-00007": "supporting",
+      "CABS-00008": "supporting",
+      "CABS-00009": "supporting",
+      "CABS-00010": "key",
+      "CABS-00011": "supporting",
+      "CABS-00012": "supporting",
+      "CABS-00013": "supporting",
+      "CABS-00014": "supporting",
+      "CABS-00015": "cover",
+      "CABS-00016": "supporting"
+    },
+    "published": true,
+    "package": true,
+    "summary": "Each evening thousands of Scarlet Ibis fly into the Caroni mangroves to roost. Trinidad's national bird stopped breeding there around 1970; today it nests at Caroni again."
+  }
+]

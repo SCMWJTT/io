@@ -696,6 +696,2864 @@
     "imageHash": "sha256:ec09b816acc97e314aa68f03787e6acd36ce433e8f9672e094d2eaf01d6dbf99"
   },
   {
+    "id": "BIRB-00001",
+    "name": "2012-07-12-bird-BIRB-00001",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Dark-headed gulls stand on sunlit sand near pale blue water, framed by blurred leaves.",
+    "rating": 0,
+    "captured": "2012-07-12T15:01:42",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 278,
+      "aperture": 5.6,
+      "shutter": "1/2000",
+      "iso": 320
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.161966,
+      "lon": -60.839877,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 1
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:01:42|BIRB-00001",
+    "imageHash": "sha256:e9a11007f56b9f60c7422edd5d23101d5c0e068940d0aa06bd7ac6e74061305e"
+  },
+  {
+    "id": "BIRB-00002",
+    "name": "2012-07-12-bird-BIRB-00002",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A pale-headed gull stands in shade on rippled sand, facing right.",
+    "rating": 0,
+    "captured": "2012-07-12T15:01:53",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/2000",
+      "iso": 1000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.161861,
+      "lon": -60.839866,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 2
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:01:53|BIRB-00002",
+    "imageHash": "sha256:7e05ca32e2f4484029580beb806cb47a1a126796d5684a7e9983f2061dd1871c"
+  },
+  {
+    "id": "BIRB-00003",
+    "name": "2012-07-12-bird-BIRB-00003",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A dark-headed gull stands in profile on sand, with other birds out of focus behind it.",
+    "rating": 0,
+    "captured": "2012-07-12T15:02:04",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/2000",
+      "iso": 320
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.16204,
+      "lon": -60.839866,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 3
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:02:04|BIRB-00003",
+    "imageHash": "sha256:6136b44bd1fb24b051ed8efe356b877c5cc7301769719f41e6b3cb28d41bf5e1"
+  },
+  {
+    "id": "BIRB-00004",
+    "name": "2012-07-12-bird-BIRB-00004",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Six dark-headed gulls stand on sand scattered with leaves and small green fruit.",
+    "rating": 0,
+    "captured": "2012-07-12T15:02:56",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/2000",
+      "iso": 250
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.161966,
+      "lon": -60.839877,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 4
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:02:56|BIRB-00004",
+    "imageHash": "sha256:8d0417b185c3e233643899d3db7f477d3f7df42c463a58ae55c2e128e28f59f3"
+  },
+  {
+    "id": "BIRB-00005",
+    "name": "2012-07-12-bird-BIRB-00005",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Two dark-headed gulls fly to the right against a blue-grey sky.",
+    "rating": 0,
+    "captured": "2012-07-12T15:05:19",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/2000",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.161808,
+      "lon": -60.839877,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 5
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:05:19|BIRB-00005",
+    "imageHash": "sha256:99e7ba9001638c8ba85977644614e86f85f36ee78ef2c70841e623c594c53604"
+  },
+  {
+    "id": "BIRB-00006",
+    "name": "2012-07-12-bird-BIRB-00006",
+    "previousNames": [],
+    "title": "A dark hood above the surf",
+    "caption": "A dark-headed gull flies over the surf. The raised wing shows black tips, and a thin white arc marks the eye.",
+    "note": "",
+    "alt": "A dark-headed gull flies over blue-green water with one wing raised and its white tail spread.",
+    "rating": 0,
+    "captured": "2012-07-12T15:05:40",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/2000",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.162071,
+      "lon": -60.839877,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 6
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:05:40|BIRB-00006",
+    "imageHash": "sha256:e739d60fe3efdc5b28de1c855e1f9259ae97330fac7f733bf86bad7575436779"
+  },
+  {
+    "id": "BIRB-00007",
+    "name": "2012-07-12-bird-BIRB-00007",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Two gulls perch on the bow of a blue and white boat with breaking waves behind them.",
+    "rating": 0,
+    "captured": "2012-07-12T15:09:27",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 10,
+      "shutter": "1/640",
+      "iso": 250
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.162287,
+      "lon": -60.839834,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 7
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-07-12T15:09:27|BIRB-00007",
+    "imageHash": "sha256:d9ca1dfa7dbe84726ac95ac16d2e79dc16aa24fff377b6e8c2815c004570884b"
+  },
+  {
+    "id": "BIRB-00008",
+    "name": "2013-08-21-bird-BIRB-00008",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A tall, long-billed bird and a smaller pale bird stand in shallow water beneath overhanging branches.",
+    "rating": 0,
+    "captured": "2013-08-21T14:49:26",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 160
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.19253,
+      "lon": -60.663833,
+      "precision": "site",
+      "elevation": 13.4
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 24
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:49:26|BIRB-00008",
+    "imageHash": "sha256:5b028a748f6acd146cd63e6cfeedb900b0d3e59f185de64e63ce87eac922a178"
+  },
+  {
+    "id": "BIRB-00009",
+    "name": "2013-08-21-bird-BIRB-00009",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A brown wader faces the camera as it steps from shallow water onto wet sand.",
+    "rating": 0,
+    "captured": "2013-08-21T14:50:35",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.19247,
+      "lon": -60.663863,
+      "precision": "site",
+      "elevation": 15
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 25
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:50:35|BIRB-00009",
+    "imageHash": "sha256:ad18b83ba7ec22930ca1703586311f0f1e87a90b0d1504d180dbe03cd59523bf"
+  },
+  {
+    "id": "BIRB-00010",
+    "name": "2013-08-21-bird-BIRB-00010",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A long-billed brown wader takes a step on wet sand with white surf behind it.",
+    "rating": 0,
+    "captured": "2013-08-21T14:50:39",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/1000",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.192468,
+      "lon": -60.663853,
+      "precision": "site",
+      "elevation": 14.2
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 26
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:50:39|BIRB-00010",
+    "imageHash": "sha256:1e649ca84c6de89f037af5b08cbe025489e4979ac68eeb6702eb6d4bfff3496d"
+  },
+  {
+    "id": "BIRB-00011",
+    "name": "2013-08-21-bird-BIRB-00011",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A small brown and white bird with a spotted breast walks across sand scattered with leaves.",
+    "rating": 0,
+    "captured": "2013-08-21T14:50:42",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.192497,
+      "lon": -60.66386,
+      "precision": "site",
+      "elevation": 16
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 27
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:50:42|BIRB-00011",
+    "imageHash": "sha256:7519255d01b94d8408a4abc7d6f99d2798b89af7134a8bd966e0c44dcb7b7b28"
+  },
+  {
+    "id": "BIRB-00012",
+    "name": "2013-08-21-bird-BIRB-00012",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A brown wader faces forward with both feet in shallow water as a white wave breaks behind it.",
+    "rating": 0,
+    "captured": "2013-08-21T14:50:54",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.192528,
+      "lon": -60.663878,
+      "precision": "site",
+      "elevation": 17.8
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 28
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:50:54|BIRB-00012",
+    "imageHash": "sha256:34dac156bf1985555e12998a3c0f6072541c0afc372dbdec3ff15cc80d663803"
+  },
+  {
+    "id": "BIRB-00013",
+    "name": "2013-08-21-bird-BIRB-00013",
+    "previousNames": [],
+    "title": "One foot above the water",
+    "caption": "A long-billed bird stands in the shallows with one leg bent. The raised toes point down just above the water.",
+    "note": "",
+    "alt": "A long-billed brown wader stands in rippling water with one leg bent and its toes pointing down.",
+    "rating": 0,
+    "captured": "2013-08-21T14:50:59",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.19254,
+      "lon": -60.663882,
+      "precision": "site",
+      "elevation": 20
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 29
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:50:59|BIRB-00013",
+    "imageHash": "sha256:a208cd250c251542117254be5346f141d367bfa6829278b8643727fc92d07815"
+  },
+  {
+    "id": "BIRB-00014",
+    "name": "2013-08-21-bird-BIRB-00014",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A brown wader with a long straight bill stands in shallow water above its reflection.",
+    "rating": 0,
+    "captured": "2013-08-21T14:51:02",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.19253,
+      "lon": -60.663877,
+      "precision": "site",
+      "elevation": 21.5
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 30
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T14:51:02|BIRB-00014",
+    "imageHash": "sha256:2a3f7a8c9c52e895d5225a797fa9643d3dbb70dc3a8d89cdebbeb40748e4f750"
+  },
+  {
+    "id": "BIRB-00015",
+    "name": "2013-08-21-bird-BIRB-00015",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A grey-brown wader with a straight bill stands in shallow surf facing right.",
+    "rating": 0,
+    "captured": "2013-08-21T17:40:54",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172103,
+      "lon": -60.837033,
+      "precision": "site",
+      "elevation": 18.6
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 31
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T17:40:54|BIRB-00015",
+    "imageHash": "sha256:5dd456530d4d4d748618d835db6a00fd05db62309916e986e6e0f66cf7023d21"
+  },
+  {
+    "id": "BIRB-00016",
+    "name": "2013-08-21-bird-BIRB-00016",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A long-legged brown wader stands at the edge of a foamy wave, its bill pointing right.",
+    "rating": 0,
+    "captured": "2013-08-21T17:45:13",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.17205,
+      "lon": -60.83699,
+      "precision": "site",
+      "elevation": 16.9
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 32
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T17:45:13|BIRB-00016",
+    "imageHash": "sha256:e869abf1e1e3999aa2cf62c1b18f63d1b13488109a40d75d1ac66e6ac1790ca9"
+  },
+  {
+    "id": "BIRB-00017",
+    "name": "2013-08-21-bird-BIRB-00017",
+    "previousNames": [],
+    "title": "White bands across dark wings",
+    "caption": "A long-billed bird banks over the water. Broad white bands cut across the dark feathers of both wings.",
+    "note": "",
+    "alt": "A brown bird banks above blue-grey water, showing bold white bands across dark wings.",
+    "rating": 0,
+    "captured": "2013-08-21T17:47:21",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.171463,
+      "lon": -60.836875,
+      "precision": "site",
+      "elevation": 10.3
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 33
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T17:47:21|BIRB-00017",
+    "imageHash": "sha256:450a264ea35dc44eed411234469b199b00abf5bab73e18610a2c86c86ee36813"
+  },
+  {
+    "id": "BIRB-00018",
+    "name": "2013-08-21-bird-BIRB-00018",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A brown bird flies past a blurred green shore with its dark, white-banded wings spread.",
+    "rating": 0,
+    "captured": "2013-08-21T17:47:21",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.171463,
+      "lon": -60.836875,
+      "precision": "site",
+      "elevation": 10.3
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 34
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-08-21T17:47:21|BIRB-00018",
+    "imageHash": "sha256:a5ef3056518f0940b0142318a3c2d8c8e0ffcd6a83c78cf2342e7afb1a013136"
+  },
+  {
+    "id": "BIRB-00019",
+    "name": "2013-12-30-bird-BIRB-00019",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A brown wader with a downcurved bill stands among shore rocks with water behind it.",
+    "rating": 0,
+    "captured": "2013-12-30T13:18:15",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 160
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.166467,
+      "lon": -60.829055,
+      "precision": "site",
+      "elevation": 17.5
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0001",
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 40
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T13:18:15|BIRB-00019",
+    "imageHash": "sha256:8c844100cef08b376e88fe2f7a2d143248106f93b98ee102db7894093de33e23"
+  },
+  {
+    "id": "BIRB-00020",
+    "name": "2013-12-30-bird-BIRB-00020",
+    "previousNames": [],
+    "title": "A bill with a long curve",
+    "caption": "A brown bird stands on a rock in profile. Its bill curves down and pale stripes frame the dark eye.",
+    "note": "",
+    "alt": "A brown wader with a long downcurved bill and a pale eyebrow stands on a rock.",
+    "rating": 0,
+    "captured": "2013-12-30T13:19:20",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 400
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.166525,
+      "lon": -60.829033,
+      "precision": "site",
+      "elevation": 13.2
+    },
+    "shoot": "BIRB",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 6,
+        "parts": [
+          "p6"
+        ],
+        "order": 41
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T13:19:20|BIRB-00020",
+    "imageHash": "sha256:5797ea09516326e7549c9328b97a846c4570ca6f2d27d5f2d75280d4a17c2fee"
+  },
+  {
+    "id": "BIRD-00001",
+    "name": "2013-12-29-bird-BIRD-00001",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A small rufous and green bird on a pale branch, framed by palmate leaves and bright yellow-green foliage.",
+    "rating": 0,
+    "captured": "2013-12-29T15:54:33",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 2.8,
+      "shutter": "1/200",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.198686,
+      "lon": -60.78689,
+      "precision": "site",
+      "elevation": 0
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 35
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T15:54:33|BIRD-00001",
+    "imageHash": "sha256:98550aba484d831611643fc28f9d439a99e0c2cf803447f72152758a3bec5d2e"
+  },
+  {
+    "id": "BIRD-00002",
+    "name": "2013-12-29-bird-BIRD-00002",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Rufous-breasted bird with a turquoise and black head perched on a slanting branch among palmate leaves.",
+    "rating": 0,
+    "captured": "2013-12-29T15:54:37",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 2.8,
+      "shutter": "1/160",
+      "iso": 125
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.198854,
+      "lon": -60.78689,
+      "precision": "site",
+      "elevation": 0
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 36
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T15:54:37|BIRD-00002",
+    "imageHash": "sha256:fc3215e8ad5bc8096969b0a7d7ef17336c4e63cee814c55ec02675931f70c406"
+  },
+  {
+    "id": "BIRD-00003",
+    "name": "2013-12-29-bird-BIRD-00003",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Green-winged bird with an orange breast and blue-edged black mask on a thin branch, foliage all around.",
+    "rating": 0,
+    "captured": "2013-12-29T15:54:45",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 2.8,
+      "shutter": "1/200",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.198349,
+      "lon": -60.787062,
+      "precision": "site",
+      "elevation": 0
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 37
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T15:54:45|BIRD-00003",
+    "imageHash": "sha256:b613e8f617437a0d00160d8056bbb3faaa65a022fcdebbd01a540ffff53a8579"
+  },
+  {
+    "id": "BIRD-00004",
+    "name": "2013-12-29-bird-BIRD-00004",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Rufous bird seen from the front on a forked branch, its long dark tail ending in a rounded paddle.",
+    "rating": 0,
+    "captured": "2013-12-29T15:58:01",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 2.8,
+      "shutter": "1/160",
+      "iso": 250
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197738,
+      "lon": -60.786217,
+      "precision": "site",
+      "elevation": 65.1
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 38
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T15:58:01|BIRD-00004",
+    "imageHash": "sha256:0ac8a8c77c8865f551216cda95c20aed87d86f1fe020c2189de9ff9009381512"
+  },
+  {
+    "id": "BIRD-00005",
+    "name": "2013-12-29-bird-BIRD-00005",
+    "previousNames": [],
+    "title": "Side On, Every Colour Showing",
+    "caption": "Turquoise-edged crown, black mask, red eye and heavy bill: the side view shows every mark you need to recognise the bird.",
+    "note": "",
+    "alt": "Side view of a rufous bird with a black mask, red eye and turquoise crown edge, perched on a branch.",
+    "rating": 0,
+    "captured": "2013-12-29T15:58:14",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 2.8,
+      "shutter": "1/160",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197722,
+      "lon": -60.78617,
+      "precision": "site",
+      "elevation": 63.6
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 39
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T15:58:14|BIRD-00005",
+    "imageHash": "sha256:699606ea6001ab2b7c3f9f08e4adb2914576fbbe77ef22aa9e025dd019373091"
+  },
+  {
+    "id": "BIRD-00006",
+    "name": "2013-12-30-bird-BIRD-00006",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Rufous bird with a turquoise crown and red eye on a branch beside large palmate leaves, long tail hanging.",
+    "rating": 0,
+    "captured": "2013-12-30T15:53:07",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 1000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197658,
+      "lon": -60.78628,
+      "precision": "site",
+      "elevation": 61.1
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 42
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T15:53:07|BIRD-00006",
+    "imageHash": "sha256:5729bf618160033224820d91e0359242ca5e4bd91bd89f4f70591745540401fb"
+  },
+  {
+    "id": "BIRD-00007",
+    "name": "2013-12-30-bird-BIRD-00007",
+    "previousNames": [],
+    "title": "The Racket at the End of the Tail",
+    "caption": "Facing the camera, the bird lets its tail hang below the branch, showing the bare shaft and the paddle at its tip.",
+    "note": "",
+    "alt": "Front view of a rufous bird on a branch, its long tail hanging down to a bare shaft and a round dark tip.",
+    "rating": 0,
+    "captured": "2013-12-30T15:53:13",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 1000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197662,
+      "lon": -60.786283,
+      "precision": "site",
+      "elevation": 61.1
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 43
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T15:53:13|BIRD-00007",
+    "imageHash": "sha256:9f802ccc4c54aea0ae2f2dfc19733e999e4901851140f0e78b0cfe77be1b9ab2"
+  },
+  {
+    "id": "BIRD-00008",
+    "name": "2013-12-30-bird-BIRD-00008",
+    "previousNames": [],
+    "title": "Two on One Tree",
+    "caption": "Two motmots perch one above the other in the same tree, their racket-tipped tails hanging straight down.",
+    "note": "",
+    "alt": "Two rufous birds with turquoise crowns perched one above the other, each with a long racket-tipped tail.",
+    "rating": 0,
+    "captured": "2013-12-30T15:56:01",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 2000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197817,
+      "lon": -60.786227,
+      "precision": "site",
+      "elevation": 65.7
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 44
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T15:56:01|BIRD-00008",
+    "imageHash": "sha256:367c68acd0b32d72649ac2f9fbbfdeb7e367ac185f20cfdc2267c3234c629a5d"
+  },
+  {
+    "id": "BIRD-00009",
+    "name": "2013-12-30-bird-BIRD-00009",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Rufous-breasted bird with a turquoise crown, black mask and red eye on a branch, long dark tail below.",
+    "rating": 0,
+    "captured": "2013-12-30T15:56:49",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 1600
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197735,
+      "lon": -60.786192,
+      "precision": "site",
+      "elevation": 66.7
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 45
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T15:56:49|BIRD-00009",
+    "imageHash": "sha256:7dcf9dbe6ba88161bfb15a0cabd4e0f2b19fbb4e6f0f67846ab6afab708a6e38"
+  },
+  {
+    "id": "BIRD-00010",
+    "name": "2013-12-30-bird-BIRD-00010",
+    "previousNames": [],
+    "title": "At Ease on a Lichen-Spotted Trunk",
+    "caption": "Unbothered by the camera, the bird sits in profile on a sloping trunk, its green back and long blue-green tail in full view.",
+    "note": "",
+    "alt": "Profile of a green-backed bird with a rufous breast and turquoise crown on a lichen-spotted trunk.",
+    "rating": 0,
+    "captured": "2013-12-30T15:58:44",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 8000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.197715,
+      "lon": -60.786322,
+      "precision": "site",
+      "elevation": 70.5
+    },
+    "shoot": "BIRD",
+    "facets": {
+      "subject": [
+        "subj-0011"
+      ],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0011"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 9,
+        "parts": [
+          "p9"
+        ],
+        "order": 46
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-30T15:58:44|BIRD-00010",
+    "imageHash": "sha256:35600750699ac629e0d3fb67ba2d8fb22824d9fb99f97b3cbca9d4d8966d8848"
+  },
+  {
+    "id": "CABS-00001",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00001",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Seven red ibis flying high in a clear, deep blue evening sky.",
+    "rating": 0,
+    "captured": "2013-03-28T17:37:04",
+    "year": 2013,
+    "width": 2000,
+    "height": 1239,
+    "aspect": 1.6142,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 105,
+      "aperture": 10,
+      "shutter": "1/200",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.59559,
+      "lon": -61.45097,
+      "precision": "site",
+      "elevation": 2.8
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 8
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:37:04|CABS-00001",
+    "imageHash": "sha256:9cf95bcadf371cdec837704f80e896742432eec0505bb7e75ab2c95f07f35074"
+  },
+  {
+    "id": "CABS-00002",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00002",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Scarlet ibis landing and perched in sunlit mangrove foliage, with a dark lens flare at the left edge.",
+    "rating": 0,
+    "captured": "2013-03-28T17:42:44",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/320",
+      "iso": 640
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597345,
+      "lon": -61.454697,
+      "precision": "site",
+      "elevation": 13.9
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 9
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:42:44|CABS-00002",
+    "imageHash": "sha256:89fb6c2b12f225210f8ce22ead8adecc0f9464656a616dce2c727e7d7b4ffe89"
+  },
+  {
+    "id": "CABS-00003",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00003",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Wide channel of blue water before a mangrove shore, with four small red ibis flying in front of the trees.",
+    "rating": 0,
+    "captured": "2013-03-28T17:43:01",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 250
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597317,
+      "lon": -61.454792,
+      "precision": "site",
+      "elevation": 13.3
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 10
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:43:01|CABS-00003",
+    "imageHash": "sha256:2d2cd4f48a15520561aabe1dc63a1c033a7c3665649617304dbc0facdfa472fd"
+  },
+  {
+    "id": "CABS-00004",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00004",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Mangrove shore along a broad channel; three red ibis fly past and two white egrets perch in the trees.",
+    "rating": 0,
+    "captured": "2013-03-28T17:43:02",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 320
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597317,
+      "lon": -61.454792,
+      "precision": "site",
+      "elevation": 13.3
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 11
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:43:02|CABS-00004",
+    "imageHash": "sha256:594e0599db04906f0eea2457cc0ebf60615d7f9c0087e9d46a719d94e05961e8"
+  },
+  {
+    "id": "CABS-00005",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00005",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "A line of red ibis flying over the top of dark green mangrove trees against a pale evening sky.",
+    "rating": 0,
+    "captured": "2013-03-28T17:43:17",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 125
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597288,
+      "lon": -61.45486,
+      "precision": "site",
+      "elevation": 10.8
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 12
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:43:17|CABS-00005",
+    "imageHash": "sha256:a7c30bc4d230164cc737efc9f619dd894122badbad91041d6cfe221426fffa55"
+  },
+  {
+    "id": "CABS-00006",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00006",
+    "previousNames": [],
+    "title": "Dropping into the mangrove",
+    "caption": "Scarlet Ibis come down out of a blue evening sky into the tops of the mangrove. Some are still flying while others settle for the night.",
+    "note": "",
+    "alt": "Flock of scarlet ibis in a blue sky, some dropping into the tops of mangrove trees below.",
+    "rating": 0,
+    "captured": "2013-03-28T17:43:19",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/320",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597273,
+      "lon": -61.454885,
+      "precision": "site",
+      "elevation": 11.2
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 13
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:43:19|CABS-00006",
+    "imageHash": "sha256:c0f76399bccaef8d3ff9aefbec48ae9dfffda0588b1a7c1b93b8a4f82b5526c6"
+  },
+  {
+    "id": "CABS-00007",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00007",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Dozens of red ibis perched across a sunlit bank of mangrove above a strip of blue water.",
+    "rating": 0,
+    "captured": "2013-03-28T17:44:46",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 640
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597188,
+      "lon": -61.454903,
+      "precision": "site",
+      "elevation": 10.4
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 14
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:44:46|CABS-00007",
+    "imageHash": "sha256:d8bdf257128c60eb66141b1cf1c8a952e1dd3de6ef2bd7566be44e834913633d"
+  },
+  {
+    "id": "CABS-00008",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00008",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Mangrove in warm evening sun, its outer branches dotted with many perched red ibis, water in front.",
+    "rating": 0,
+    "captured": "2013-03-28T17:46:44",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 640
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597255,
+      "lon": -61.454945,
+      "precision": "site",
+      "elevation": 14.1
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 15
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:46:44|CABS-00008",
+    "imageHash": "sha256:4b9412a07c7a35dd5739abfe82e621d79d5f8c1022e0b77466e936ad07a8a4c9"
+  },
+  {
+    "id": "CABS-00009",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00009",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Bright red ibis scattered through dense green mangrove foliage at the water's edge.",
+    "rating": 0,
+    "captured": "2013-03-28T17:47:09",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/400",
+      "iso": 800
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597258,
+      "lon": -61.454952,
+      "precision": "site",
+      "elevation": 14.7
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 16
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:47:09|CABS-00009",
+    "imageHash": "sha256:79a292909c8ef8e10ebc2f746750d0f3515d4ed2fa8eeeaad487b5dc647fbb28"
+  },
+  {
+    "id": "CABS-00010",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00010",
+    "previousNames": [],
+    "title": "Last light, last arrivals",
+    "caption": "A late group of Scarlet Ibis heads for the roost against the clouds of dusk. By now the red has faded almost to silhouette.",
+    "note": "",
+    "alt": "Ibis seen almost as silhouettes flying above treetops, with orange-lit clouds below a blue dusk sky.",
+    "rating": 0,
+    "captured": "2013-03-28T17:59:02",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 200,
+      "aperture": 4.5,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597232,
+      "lon": -61.454972,
+      "precision": "site",
+      "elevation": 24.6
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 17
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T17:59:02|CABS-00010",
+    "imageHash": "sha256:d44c3aa83a37c2c422e0eb23107feb828932c1c9ccc45038adf01e814e499419"
+  },
+  {
+    "id": "CABS-00011",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00011",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Loose flock of dark red ibis flying across a dim violet and grey evening sky.",
+    "rating": 0,
+    "captured": "2013-03-28T18:01:31",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 200
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597238,
+      "lon": -61.45501,
+      "precision": "site",
+      "elevation": 6
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 18
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T18:01:31|CABS-00011",
+    "imageHash": "sha256:be672091f2f8fad9689d5a73bdcc569344681cd6cb2ce94ba372d688458f524f"
+  },
+  {
+    "id": "CABS-00012",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00012",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Eight scarlet ibis flying low in front of a wall of yellow-green mangrove above water.",
+    "rating": 0,
+    "captured": "2013-03-28T18:01:37",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 2000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.59723,
+      "lon": -61.454985,
+      "precision": "site",
+      "elevation": 6.7
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 19
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T18:01:37|CABS-00012",
+    "imageHash": "sha256:4027f2d6570328ff8599ab860a4a721629fb2a5a7a170248c29742625879a3bb"
+  },
+  {
+    "id": "CABS-00013",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00013",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Three ibis flying in line beneath large pink and orange evening clouds above dark trees.",
+    "rating": 0,
+    "captured": "2013-03-28T18:02:11",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 400
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597228,
+      "lon": -61.454957,
+      "precision": "site",
+      "elevation": 11
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 20
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T18:02:11|CABS-00013",
+    "imageHash": "sha256:e720edb1a17606f23baa328c24c32dda6ebed706026e49690b27b991a21b5eb1"
+  },
+  {
+    "id": "CABS-00014",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00014",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Over a hundred red ibis perched and landing in a mangrove thicket beside the water.",
+    "rating": 0,
+    "captured": "2013-03-28T18:02:40",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/125",
+      "iso": 1000
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597283,
+      "lon": -61.454912,
+      "precision": "site",
+      "elevation": 19.5
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 21
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T18:02:40|CABS-00014",
+    "imageHash": "sha256:f31d106b072025b1464dec0a8e8a3fb3c0780dc95d937867feee56fc063ecf51"
+  },
+  {
+    "id": "CABS-00015",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00015",
+    "previousNames": [],
+    "title": "Low over the water at day's end",
+    "caption": "A flock of Scarlet Ibis crosses the channel in front of the Caroni mangrove. This is the view the evening boats come for.",
+    "note": "",
+    "alt": "Flock of scarlet ibis flying over open water in front of green mangrove, with misty hills behind.",
+    "rating": 0,
+    "captured": "2013-03-28T18:04:33",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/125",
+      "iso": 800
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597233,
+      "lon": -61.454938,
+      "precision": "site",
+      "elevation": 15.9
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 22
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T18:04:33|CABS-00015",
+    "imageHash": "sha256:19030695bf0dcbdc9b534fd09a89fa5a55a3fe951815d48c0518860416d22af5"
+  },
+  {
+    "id": "CABS-00016",
+    "name": "2013-03-28-caroni-bird-sanctuary-CABS-00016",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "Close flock of scarlet ibis flying low over rippled blue water in front of mangrove, black wing tips visible.",
+    "rating": 0,
+    "captured": "2013-03-28T18:04:38",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/125",
+      "iso": 400
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 10.597238,
+      "lon": -61.454937,
+      "precision": "site",
+      "elevation": 15.6
+    },
+    "shoot": "CABS",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": [
+        "plc-0010"
+      ]
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000009",
+        "part": 13,
+        "parts": [
+          "p13"
+        ],
+        "order": 23
+      }
+    ],
+    "features": [
+      "return-of-the-scarlet-ibis"
+    ],
+    "sortKey": "2013-03-28T18:04:38|CABS-00016",
+    "imageHash": "sha256:bf90f783d7161403e2ce760313f482f58b8831d9a92049a4d1c45de020850ef8"
+  },
+  {
     "id": "WIND-00001",
     "name": "2012-12-22-wind-WIND-00001",
     "previousNames": [],

@@ -51,6 +51,80 @@
   ],
   "nodes": [
     {
+      "id": "subj-0001",
+      "tree": "subject",
+      "parent": null,
+      "label": "Living things",
+      "slug": "living-things",
+      "path": [
+        "subj-0001"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 1,
+      "crossRefs": [],
+      "photoCount": 30,
+      "seriesCount": 1,
+      "stories": [],
+      "storyCount": 2
+    },
+    {
+      "id": "subj-0003",
+      "tree": "subject",
+      "parent": "subj-0001",
+      "label": "Animals",
+      "slug": "animals",
+      "path": [
+        "subj-0001",
+        "subj-0003"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 2,
+      "crossRefs": [],
+      "photoCount": 30,
+      "seriesCount": 1,
+      "stories": [],
+      "storyCount": 2
+    },
+    {
+      "id": "subj-0011",
+      "tree": "subject",
+      "parent": "subj-0003",
+      "label": "Birds",
+      "slug": "birds",
+      "path": [
+        "subj-0001",
+        "subj-0003",
+        "subj-0011"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 1,
+      "crossRefs": [],
+      "photoCount": 30,
+      "seriesCount": 0,
+      "stories": [
+        {
+          "collection": "SER-000009",
+          "story": "p9",
+          "role": "primary"
+        },
+        {
+          "collection": "SER-000009",
+          "story": "p13",
+          "role": "primary"
+        }
+      ],
+      "storyCount": 2
+    },
+    {
       "id": "act-0005",
       "tree": "activity",
       "parent": null,
@@ -97,6 +171,32 @@
       "storyCount": 0
     },
     {
+      "id": "act-0009",
+      "tree": "activity",
+      "parent": null,
+      "label": "Nature Seeking",
+      "slug": "nature-seeking",
+      "path": [
+        "act-0009"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 9,
+      "crossRefs": [],
+      "photoCount": 0,
+      "seriesCount": 0,
+      "stories": [
+        {
+          "collection": "SER-000009",
+          "story": "p6",
+          "role": "primary"
+        }
+      ],
+      "storyCount": 1
+    },
+    {
       "id": "plc-0001",
       "tree": "place",
       "parent": null,
@@ -111,7 +211,7 @@
       "cover": null,
       "order": 1,
       "crossRefs": [],
-      "photoCount": 0,
+      "photoCount": 19,
       "seriesCount": 0,
       "stories": [
         {
@@ -121,6 +221,93 @@
         }
       ],
       "storyCount": 1
+    },
+    {
+      "id": "plc-0008",
+      "tree": "place",
+      "parent": null,
+      "label": "Countries",
+      "slug": "countries",
+      "path": [
+        "plc-0008"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 7,
+      "crossRefs": [],
+      "photoCount": 36,
+      "seriesCount": 0,
+      "stories": [],
+      "storyCount": 0
+    },
+    {
+      "id": "plc-0009",
+      "tree": "place",
+      "parent": "plc-0008",
+      "label": "Trinidad & Tobago",
+      "slug": "trinidad-tobago",
+      "path": [
+        "plc-0008",
+        "plc-0009"
+      ],
+      "aliases": [
+        "Trinidad"
+      ],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 1,
+      "crossRefs": [],
+      "photoCount": 36,
+      "seriesCount": 0,
+      "stories": [],
+      "storyCount": 0
+    },
+    {
+      "id": "plc-0010",
+      "tree": "place",
+      "parent": "plc-0009",
+      "label": "Trinidad",
+      "slug": "trinidad",
+      "path": [
+        "plc-0008",
+        "plc-0009",
+        "plc-0010"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 1,
+      "crossRefs": [],
+      "photoCount": 16,
+      "seriesCount": 0,
+      "stories": [],
+      "storyCount": 0
+    },
+    {
+      "id": "plc-0011",
+      "tree": "place",
+      "parent": "plc-0009",
+      "label": "Tobago",
+      "slug": "tobago",
+      "path": [
+        "plc-0008",
+        "plc-0009",
+        "plc-0011"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 2,
+      "crossRefs": [],
+      "photoCount": 20,
+      "seriesCount": 0,
+      "stories": [],
+      "storyCount": 0
     }
   ]
 }
