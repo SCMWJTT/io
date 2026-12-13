@@ -68,7 +68,7 @@
       "photoCount": 30,
       "seriesCount": 1,
       "stories": [],
-      "storyCount": 2
+      "storyCount": 3
     },
     {
       "id": "subj-0003",
@@ -89,7 +89,7 @@
       "photoCount": 30,
       "seriesCount": 1,
       "stories": [],
-      "storyCount": 2
+      "storyCount": 3
     },
     {
       "id": "subj-0011",
@@ -113,6 +113,11 @@
       "stories": [
         {
           "collection": "SER-000009",
+          "story": "p4",
+          "role": "primary"
+        },
+        {
+          "collection": "SER-000009",
           "story": "p9",
           "role": "primary"
         },
@@ -122,7 +127,7 @@
           "role": "primary"
         }
       ],
-      "storyCount": 2
+      "storyCount": 3
     },
     {
       "id": "act-0005",
