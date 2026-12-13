@@ -56,6 +56,7 @@ The sample deployment is ready to review before Facets is connected. Live Facets
 - IO Standard 0.2 adds styling for Gallery Posters and on-image Full-width captions, plus arrows, ellipses, freehand lines, colours and photo labels for Annotated Details. Existing 0.1 deliveries can still be built and deployed.
 - IO Standard 0.3 adds authored text boxes and translucent panels. IO Standard 0.4 adds Map Groups, Story Icons, Story Bars and Comparison Pairs, plus links from Map Insets and Atlas Stories to Map Groups.
 - The Features renderer covers plain editorial text and the common photo, gallery, Collection, Album and map embeds. The extended Feature Standard media and illustration treatments can be added as examples arrive.
+- To temporarily clear the live editorial pages, set `siteCleared: true` in the active `content/manifest.json`. Keep the rest of the snapshot and its ledger so Facets can prepare its next delivery. The next accepted delivery replaces that manifest and becomes visible automatically.
 - If Cloudflare deploy fails after GitHub accepts a delivery, the previous Worker version remains live. Correct the deployment error, then run **Receive and deploy** again from `main`. The IO index shows which delivery is actually being served.
 - Use **Roll back** in GitHub Actions, or the Facets rollback control, with an earlier accepted Publish ID to restore that snapshot as a new delivery. Images need to remain present in R2.
 - The Atlas uses Leaflet with OpenStreetMap attribution. Its photograph list also works when tiles cannot load.

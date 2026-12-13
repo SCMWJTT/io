@@ -1,12 +1,12 @@
 ---
 import Base from '../layouts/Base.astro'
-import { diagnostics, ioVersion, publishId, usingSample } from '../lib/content.mjs'
+import { diagnostics, ioVersion, publishId, siteCleared, usingSample } from '../lib/content.mjs'
 import { ioStandards, types } from '../lib/io.mjs'
 ---
 <Base title="Image Object index">
   <header class="page-heading">
     <h1>Image Object index</h1>
-    <p>{usingSample ? 'Sample delivery' : publishId}{ioVersion && ' · IO Standard ' + ioVersion} · {diagnostics.length} {diagnostics.length === 1 ? 'object' : 'objects'}</p>
+    <p>{siteCleared ? 'Site cleared' : usingSample ? 'Sample delivery' : publishId}{ioVersion && ' · IO Standard ' + ioVersion} · {diagnostics.length} {diagnostics.length === 1 ? 'object' : 'objects'}</p>
   </header>
   {diagnostics.length ? <div class="object-table"><table>
     <thead><tr><th scope="col">Object</th><th scope="col">Type</th><th scope="col">Revision</th><th scope="col">Placement</th><th scope="col">Result</th></tr></thead>

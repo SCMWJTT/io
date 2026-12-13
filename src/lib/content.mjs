@@ -11,12 +11,14 @@ function read(name, fallback) {
   return JSON.parse(readFileSync(path, 'utf8').replace(/^\uFEFF/, ''))
 }
 export const manifest = read('manifest', {})
+export const siteCleared = manifest.siteCleared === true
+const readEditorial = (name, fallback) => siteCleared ? fallback : read(name, fallback)
 export const usingSample = manifest.site?.key === 'io-sample'
 export const publishId = manifest.publishId ?? manifest.id ?? (usingSample ? 'Sample delivery' : 'Local delivery')
-export const photos = new Map(read('photos', []).map(p => [p.id, p]))
-export const collections = read('series', [])
-const featureRecords = read('features', [])
-const facets = read('facets', { nodes: [], trees: [] })
+export const photos = new Map(readEditorial('photos', []).map(p => [p.id, p]))
+export const collections = readEditorial('series', [])
+const featureRecords = readEditorial('features', [])
+const facets = readEditorial('facets', { nodes: [], trees: [] })
 const token = value => encodeURIComponent(value)
 export const collectionHref = c => '/collections/' + token(c.slug || c.id) + '/'
 export const storyHref = (c, s) => {
@@ -77,7 +79,7 @@ export const position = p => {
   const { lat, lon } = p?.position ?? {}
   return Number.isFinite(lat) && Math.abs(lat) <= 90 && Number.isFinite(lon) && Math.abs(lon) <= 180 ? [lat, lon] : null
 }
-const raw = manifest.imageObjects
+const raw = siteCleared ? undefined : manifest.imageObjects
 export const ioVersion = raw?.standard
 const { plans, notes, atlas, bars, mapGroups } = organize(ioStandards.includes(ioVersion) && Array.isArray(raw.objects) ? raw.objects : [], { owner, photos, position })
 export const diagnostics = notes
