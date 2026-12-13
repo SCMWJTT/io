@@ -1,0 +1,126 @@
+{
+  "trees": [
+    {
+      "key": "subject",
+      "name": "Subject",
+      "question": "What is the main thing shown?",
+      "icon": "subject",
+      "levels": [],
+      "order": 1
+    },
+    {
+      "key": "activity",
+      "name": "Activity",
+      "question": "What is being done?",
+      "icon": "activity",
+      "levels": [],
+      "order": 2
+    },
+    {
+      "key": "event",
+      "name": "Event",
+      "question": "Which specific occasion?",
+      "icon": "event",
+      "levels": [],
+      "order": 3
+    },
+    {
+      "key": "people",
+      "name": "People",
+      "question": "Who is the focus?",
+      "icon": "people",
+      "levels": [],
+      "order": 4
+    },
+    {
+      "key": "theme",
+      "name": "Theme",
+      "question": "Which larger idea?",
+      "icon": "theme",
+      "levels": [],
+      "order": 5
+    },
+    {
+      "key": "place",
+      "name": "Place",
+      "question": "Which place is this about? The named place of interest, not its map position.",
+      "icon": "place",
+      "levels": [],
+      "order": 6
+    }
+  ],
+  "nodes": [
+    {
+      "id": "act-0005",
+      "tree": "activity",
+      "parent": null,
+      "label": "Recreation",
+      "slug": "recreation",
+      "path": [
+        "act-0005"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 5,
+      "crossRefs": [],
+      "photoCount": 0,
+      "seriesCount": 0,
+      "stories": [
+        {
+          "collection": "SER-000015",
+          "story": "p2",
+          "role": "primary"
+        }
+      ],
+      "storyCount": 1
+    },
+    {
+      "id": "act-0007",
+      "tree": "activity",
+      "parent": null,
+      "label": "Travel and sightseeing",
+      "slug": "travel-and-sightseeing",
+      "path": [
+        "act-0007"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 7,
+      "crossRefs": [],
+      "photoCount": 0,
+      "seriesCount": 1,
+      "stories": [],
+      "storyCount": 0
+    },
+    {
+      "id": "plc-0001",
+      "tree": "place",
+      "parent": null,
+      "label": "Beaches and coast",
+      "slug": "beaches-and-coast",
+      "path": [
+        "plc-0001"
+      ],
+      "aliases": [],
+      "shortCode": "",
+      "description": "",
+      "cover": null,
+      "order": 1,
+      "crossRefs": [],
+      "photoCount": 0,
+      "seriesCount": 0,
+      "stories": [
+        {
+          "collection": "SER-000015",
+          "story": "p1",
+          "role": "primary"
+        }
+      ],
+      "storyCount": 1
+    }
+  ]
+}

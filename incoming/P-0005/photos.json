@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "BEAC-00001",
+    "name": "2012-12-22-beac-BEAC-00001",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T11:38:30",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM",
+      "focal": 70,
+      "aperture": 2.8,
+      "shutter": "1/5000",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172552,
+      "lon": -60.839255,
+      "precision": "site",
+      "elevation": 7.9
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 3
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T11:38:30|BEAC-00001",
+    "imageHash": "sha256:981412865a607244bb421548d37e4ce7edb5f097abe3b4715df05ff546c05f30"
+  },
+  {
+    "id": "BEAC-00002",
+    "name": "2013-12-29-beac-BEAC-00002",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T10:29:44",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 9,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172937,
+      "lon": -60.839233,
+      "precision": "site",
+      "elevation": 40.7
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 35
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T10:29:44|BEAC-00002",
+    "imageHash": "sha256:84f127a9bf5d5b69db90cff8e084d7af4ae7d63dd38e40c52bc1a83dd01805ba"
+  },
+  {
+    "id": "BEAC-00003",
+    "name": "2013-12-29-beac-BEAC-00003",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T10:29:59",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 9,
+      "shutter": "1/250",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172952,
+      "lon": -60.839202,
+      "precision": "site",
+      "elevation": 40.7
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 36
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T10:29:59|BEAC-00003",
+    "imageHash": "sha256:caa9628c553205f05bb0a9e3b97a1685a09dfdeaf97c6412f3b067daa67d1229"
+  },
+  {
+    "id": "BEAC-00004",
+    "name": "2013-12-29-beac-BEAC-00004",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T10:30:55",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 9,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172765,
+      "lon": -60.839407,
+      "precision": "site",
+      "elevation": 4.3
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 37
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T10:30:55|BEAC-00004",
+    "imageHash": "sha256:10bcf0d64c6983fc14e81081647dffc0de0de303754aa09b60803cb69902ce9e"
+  },
+  {
+    "id": "BEAC-00005",
+    "name": "2013-12-29-beac-BEAC-00005",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T10:31:24",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 9,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172632,
+      "lon": -60.839393,
+      "precision": "site",
+      "elevation": 0.8
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 38
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T10:31:24|BEAC-00005",
+    "imageHash": "sha256:97b12ae9ead6af8b75c9e727188f20af752ca6bf505f6c2b4c406c277d68ca13"
+  },
+  {
+    "id": "BEAC-00006",
+    "name": "2013-12-29-beac-BEAC-00006",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T10:36:49",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 9,
+      "shutter": "1/400",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172513,
+      "lon": -60.839167,
+      "precision": "site",
+      "elevation": 12
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 39
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T10:36:49|BEAC-00006",
+    "imageHash": "sha256:aa35bb234ff7d4ea1653a6deed18665d5e2d1494b259996d1f2d8d27a0f53e6c"
+  },
+  {
+    "id": "BEAC-00007",
+    "name": "2013-12-29-beac-BEAC-00007",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T11:25:35",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 8,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.17304,
+      "lon": -60.838953,
+      "precision": "site",
+      "elevation": 7.6
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 40
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T11:25:35|BEAC-00007",
+    "imageHash": "sha256:52272a7a7764263b72586a5c1b44bbc910d2a4d930011569eb86a0467c009af7"
+  },
+  {
+    "id": "BEAC-00008",
+    "name": "2013-12-29-beac-BEAC-00008",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T11:26:44",
+    "year": 2013,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 8,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.173165,
+      "lon": -60.83861,
+      "precision": "site",
+      "elevation": 6.3
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 41
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T11:26:44|BEAC-00008",
+    "imageHash": "sha256:dae39635cec250b505c701f74252f1d85e77d9df9485d03e067247ffc4c1521d"
+  },
+  {
+    "id": "BEAC-00009",
+    "name": "2013-12-29-beac-BEAC-00009",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T11:30:18",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 102,
+      "aperture": 9,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.173003,
+      "lon": -60.83789,
+      "precision": "site",
+      "elevation": 0.8
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 42
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T11:30:18|BEAC-00009",
+    "imageHash": "sha256:3e9cbf3f90d339a69d3cd67fea9059739b2c54f859cba26befdde2a772370e80"
+  },
+  {
+    "id": "BEAC-00010",
+    "name": "2013-12-29-beac-BEAC-00010",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T11:30:27",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 105,
+      "aperture": 4,
+      "shutter": "1/2500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.173005,
+      "lon": -60.837902,
+      "precision": "site",
+      "elevation": 1.9
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 43
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T11:30:27|BEAC-00010",
+    "imageHash": "sha256:2a0c9d8a3e8a50aaf566e3dc556796e926bbc8c1e6f806213f60327d83470305"
+  },
+  {
+    "id": "BEAC-00011",
+    "name": "2013-12-29-beac-BEAC-00011",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T11:32:16",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 105,
+      "aperture": 4,
+      "shutter": "1/2500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.173128,
+      "lon": -60.83828,
+      "precision": "site",
+      "elevation": 0.3
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 44
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T11:32:16|BEAC-00011",
+    "imageHash": "sha256:996ebbc67e9fe104182b8b101ae69b3da91ff3329c92aa8db658df1c8eea1f2a"
+  },
+  {
+    "id": "BEAC-00012",
+    "name": "2013-12-29-beac-BEAC-00012",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2013-12-29T12:59:07",
+    "year": 2013,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF24-105mm f/4L IS USM",
+      "focal": 24,
+      "aperture": 9,
+      "shutter": "1/400",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.17115,
+      "lon": -60.839982,
+      "precision": "site",
+      "elevation": 9
+    },
+    "shoot": "BEAC",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 1,
+        "parts": [
+          "p1"
+        ],
+        "order": 45
+      }
+    ],
+    "features": [],
+    "sortKey": "2013-12-29T12:59:07|BEAC-00012",
+    "imageHash": "sha256:ec09b816acc97e314aa68f03787e6acd36ce433e8f9672e094d2eaf01d6dbf99"
+  },
+  {
+    "id": "WIND-00001",
+    "name": "2012-12-22-wind-WIND-00001",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T11:22:02",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/1250",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.171648,
+      "lon": -60.836897,
+      "precision": "site",
+      "elevation": 10.8
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 1
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T11:22:02|WIND-00001",
+    "imageHash": "sha256:a591d8890585575aad1f80c6da1d0c77bae3e8822c59946a945b31c926b96095"
+  },
+  {
+    "id": "WIND-00002",
+    "name": "2012-12-22-wind-WIND-00002",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T11:28:08",
+    "year": 2012,
+    "width": 1333,
+    "height": 2000,
+    "aspect": 0.6665,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/1600",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172725,
+      "lon": -60.837398,
+      "precision": "site",
+      "elevation": 7.3
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 2
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T11:28:08|WIND-00002",
+    "imageHash": "sha256:59878a0acff012eb9af43f942e8d11a437ee75d262244e61ec55b8f2bbad1c31"
+  },
+  {
+    "id": "WIND-00003",
+    "name": "2012-12-22-wind-WIND-00003",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:24:44",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 4
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:24:44|WIND-00003",
+    "imageHash": "sha256:b909801728e674a9296173ff10f7bcfe83c3df17d516e80f34c46228a93c561c"
+  },
+  {
+    "id": "WIND-00004",
+    "name": "2012-12-22-wind-WIND-00004",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:28:45",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 5
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:28:45|WIND-00004",
+    "imageHash": "sha256:550d9053f3b6abd99dd57bf8a3e49707d29c6b6073727df825cadebc39fd371a"
+  },
+  {
+    "id": "WIND-00005",
+    "name": "2012-12-22-wind-WIND-00005",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:47",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 6
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:47|WIND-00005",
+    "imageHash": "sha256:2115f1815420bbc5763298b767ee720aaf8ee4376c2f8b7cadcf21b0fb0f6591"
+  },
+  {
+    "id": "WIND-00006",
+    "name": "2012-12-22-wind-WIND-00006",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:47",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 7
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:47|WIND-00006",
+    "imageHash": "sha256:7dc46cc0d09485d88ca710f7dc1de8c29c73d5a181e816895d5f0ed8eabc928c"
+  },
+  {
+    "id": "WIND-00007",
+    "name": "2012-12-22-wind-WIND-00007",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:48",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 5.6,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 8
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:48|WIND-00007",
+    "imageHash": "sha256:68ee575d6cc51896d237e400cce15f69d2dc35ec944aec7d7a49edc8580f7b27"
+  },
+  {
+    "id": "WIND-00008",
+    "name": "2012-12-22-wind-WIND-00008",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:49",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 350,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 9
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:49|WIND-00008",
+    "imageHash": "sha256:26a9b7c7c2b94eb42f4497dc88a2aab6fefe56b92b22b1904f107a4f1f7f0f88"
+  },
+  {
+    "id": "WIND-00009",
+    "name": "2012-12-22-wind-WIND-00009",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:49",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 245,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 10
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:49|WIND-00009",
+    "imageHash": "sha256:fc6e404246faeabd5ed6f3236e078e01041a16fa64d0b593963f11622330744d"
+  },
+  {
+    "id": "WIND-00010",
+    "name": "2012-12-22-wind-WIND-00010",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:50",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 200,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 11
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:50|WIND-00010",
+    "imageHash": "sha256:7c76ab456a7fe992827a5e3482477d5b856d74f55c6da4ebd9bfe75d901f2aa6"
+  },
+  {
+    "id": "WIND-00011",
+    "name": "2012-12-22-wind-WIND-00011",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:31:50",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 185,
+      "aperture": 5.6,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 12
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:31:50|WIND-00011",
+    "imageHash": "sha256:eeb9591ac331509ee7f97bde7ad93120bcc7bad6e95b1b4b87bd737df2a1e236"
+  },
+  {
+    "id": "WIND-00012",
+    "name": "2012-12-22-wind-WIND-00012",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:20",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 13
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:20|WIND-00012",
+    "imageHash": "sha256:08f1196af5935ba2c2c58f5d33a9b08b21627771ab2b262e022daec7ae20566f"
+  },
+  {
+    "id": "WIND-00013",
+    "name": "2012-12-22-wind-WIND-00013",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:23",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 14
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:23|WIND-00013",
+    "imageHash": "sha256:ddf8af7c5bf364e4f77ab18eb46514e7606b3ca1ca9ecadafa53bb043aafbe11"
+  },
+  {
+    "id": "WIND-00014",
+    "name": "2012-12-22-wind-WIND-00014",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:24",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 15
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:24|WIND-00014",
+    "imageHash": "sha256:e14450687eb459a7fd0211c0de7643089728aaeb6a678701ed88bb926e93167c"
+  },
+  {
+    "id": "WIND-00015",
+    "name": "2012-12-22-wind-WIND-00015",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:24",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 16
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:24|WIND-00015",
+    "imageHash": "sha256:5a5a9624a08d2def00d27558c8f0321eaf91ee0e786073d04cb3bfd565a13d01"
+  },
+  {
+    "id": "WIND-00016",
+    "name": "2012-12-22-wind-WIND-00016",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:24",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/800",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 17
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:24|WIND-00016",
+    "imageHash": "sha256:fa298130413f4334dabf8401c72dc28543dfe013085ff776c127703f984e789e"
+  },
+  {
+    "id": "WIND-00017",
+    "name": "2012-12-22-wind-WIND-00017",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:26",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 18
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:26|WIND-00017",
+    "imageHash": "sha256:51525d9e68a22d069663c5ea6bbf3b1fc81a1ec54562252e9532c988e5d05454"
+  },
+  {
+    "id": "WIND-00018",
+    "name": "2012-12-22-wind-WIND-00018",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:26",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 19
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:26|WIND-00018",
+    "imageHash": "sha256:4b2aa3b95b4ae461897cc5106bb6a7bd45cf60a74c86df9fcb224725d2b80e4f"
+  },
+  {
+    "id": "WIND-00019",
+    "name": "2012-12-22-wind-WIND-00019",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:26",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 20
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:26|WIND-00019",
+    "imageHash": "sha256:18e40ae8195aac64a1c9b7b077e087e34e2ac55e49a8f8fcbdbf823995a21fb3"
+  },
+  {
+    "id": "WIND-00020",
+    "name": "2012-12-22-wind-WIND-00020",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:27",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/640",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 21
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:27|WIND-00020",
+    "imageHash": "sha256:79848d9c30e92db9761e39ed3c8089e09169f2e0da7cf14deee52e42a001e673"
+  },
+  {
+    "id": "WIND-00021",
+    "name": "2012-12-22-wind-WIND-00021",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:33:27",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 6.3,
+      "shutter": "1/500",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 22
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:33:27|WIND-00021",
+    "imageHash": "sha256:7e71f74bac4f15af9a77f8573e8a176cacf5f8c892b148b125a846817fe14485"
+  },
+  {
+    "id": "WIND-00022",
+    "name": "2012-12-22-wind-WIND-00022",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:37:04",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 16,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 23
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:37:04|WIND-00022",
+    "imageHash": "sha256:572c1c78d506f5d133b797f3308d0b66e48ca8c04767c5426a56389bf860ce1d"
+  },
+  {
+    "id": "WIND-00023",
+    "name": "2012-12-22-wind-WIND-00023",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:38:01",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 24
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:38:01|WIND-00023",
+    "imageHash": "sha256:ed65b82fcb20aeb2b59603641aa3bb89e48088a277bea3771b40465b3342d571"
+  },
+  {
+    "id": "WIND-00024",
+    "name": "2012-12-22-wind-WIND-00024",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:24",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.17286,
+      "lon": -60.838535,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 25
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:24|WIND-00024",
+    "imageHash": "sha256:6916fc9e3f20292dd72e644fded583e0462e07ac54d8540aa51b2b9a341f1819"
+  },
+  {
+    "id": "WIND-00025",
+    "name": "2012-12-22-wind-WIND-00025",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:25",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 26
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:25|WIND-00025",
+    "imageHash": "sha256:0c28743979f38aeb7c0cd0254a577c084202d6d29d02a6205442436b70fe2a9a"
+  },
+  {
+    "id": "WIND-00026",
+    "name": "2012-12-22-wind-WIND-00026",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:26",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 27
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:26|WIND-00026",
+    "imageHash": "sha256:9702b70741a2fff30c9b8ebb2124b41bd81b1a266387b30f06afa7f7ac3aa539"
+  },
+  {
+    "id": "WIND-00027",
+    "name": "2012-12-22-wind-WIND-00027",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:26",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 28
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:26|WIND-00027",
+    "imageHash": "sha256:2c10021e55849d7a0d9f2c0c9a8a05567c2f5004aa2dac49f36aee40eb853e5d"
+  },
+  {
+    "id": "WIND-00028",
+    "name": "2012-12-22-wind-WIND-00028",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:27",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 29
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:27|WIND-00028",
+    "imageHash": "sha256:e11be19b1186a473ff094944652ff242dac7fe576751c24ea853581c44dd3e43"
+  },
+  {
+    "id": "WIND-00029",
+    "name": "2012-12-22-wind-WIND-00029",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:27",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 16,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172866,
+      "lon": -60.838428,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 30
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:27|WIND-00029",
+    "imageHash": "sha256:6e73641a699acd8e3114a288631023244da6c99a19b5a795e0256de8874ec715"
+  },
+  {
+    "id": "WIND-00030",
+    "name": "2012-12-22-wind-WIND-00030",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:28",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 16,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172881,
+      "lon": -60.838444,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 31
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:28|WIND-00030",
+    "imageHash": "sha256:4aee06a950cb66e011a596e12f8197fcef094e79b34d688bf1c5e7e2fc8c7f83"
+  },
+  {
+    "id": "WIND-00031",
+    "name": "2012-12-22-wind-WIND-00031",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:29",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 32
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:29|WIND-00031",
+    "imageHash": "sha256:6586ce451bcc56a26b9f0bff2850d5944f1ed5941107a00f63c59a0247c215c1"
+  },
+  {
+    "id": "WIND-00032",
+    "name": "2012-12-22-wind-WIND-00032",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:44",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 33
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:44|WIND-00032",
+    "imageHash": "sha256:d59a315c7b82c7fdb651240a065df45d389e0e02b328dc7b37a3406cd805a3ca"
+  },
+  {
+    "id": "WIND-00033",
+    "name": "2012-12-22-wind-WIND-00033",
+    "previousNames": [],
+    "title": "",
+    "caption": "",
+    "note": "",
+    "alt": "",
+    "rating": 0,
+    "captured": "2012-12-22T15:40:44",
+    "year": 2012,
+    "width": 2000,
+    "height": 1333,
+    "aspect": 1.5004,
+    "camera": {
+      "body": "Canon EOS 5D Mark III",
+      "lens": "EF70-200mm f/2.8L IS II USM +2x III",
+      "focal": 400,
+      "aperture": 14,
+      "shutter": "1/80",
+      "iso": 100
+    },
+    "rights": {
+      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
+      "copyright": "",
+      "licence": "All rights reserved",
+      "credit": ""
+    },
+    "position": {
+      "lat": 11.172865,
+      "lon": -60.838584,
+      "precision": "site",
+      "elevation": null
+    },
+    "shoot": "WIND",
+    "facets": {
+      "subject": [],
+      "activity": [],
+      "event": [],
+      "people": [],
+      "theme": [],
+      "place": []
+    },
+    "location": null,
+    "series": [
+      {
+        "id": "SER-000015",
+        "part": 2,
+        "parts": [
+          "p2"
+        ],
+        "order": 34
+      }
+    ],
+    "features": [],
+    "sortKey": "2012-12-22T15:40:44|WIND-00033",
+    "imageHash": "sha256:a0ac22c20723be3a55f57b25785f372cacabd5aa8d3838c46429ee0184a246ac"
+  }
+]
