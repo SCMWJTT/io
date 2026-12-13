@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro'
+import Picture from '../../components/Picture.astro'
+import ImageObject from '../../components/ImageObject.astro'
+import Gallery from '../../components/Gallery.astro'
+import Tile from '../../components/Tile.astro'
+import { collections, stories, collectionHref, coverOf, collectionCopy, storyCopy, titleOf, inline, planFor } from '../../lib/content.mjs'
+import { paragraphs } from '../../lib/io.mjs'
+export function getStaticPaths() {
+  const route = href => href.split('/').slice(2,-1).map(decodeURIComponent).join('/')
+  return [...collections.map(c => ({ params:{path:route(collectionHref(c))},props:{c,s:null,href:collectionHref(c)} })),
+    ...stories.map(({c,s,href}) => ({params:{path:route(href)},props:{c,s,href}}))]
+}
+const { c, s, href } = Astro.props
+const page = s || c
+const plan = planFor(href)
+const blocks = paragraphs(s ? storyCopy(s) : collectionCopy(c))
+const collectionStories = stories.filter(o => o.c.id === c.id)
+const cover = coverOf(page)
+---
+<Base title={titleOf(page)}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a>{s && <><span aria-hidden="true">/</span><a href={collectionHref(c)}>{titleOf(c)}</a></>}</nav>
+  <header class="page-heading compact"><p class="kicker">{s ? 'Story' : 'Collection'}</p><h1>{titleOf(page)}</h1>
+    {page.summary && <p>{page.summary}</p>}
+  </header>
+  {plan.lead.length ? plan.lead.map(io => <ImageObject {io} />) : cover && <Picture photo={cover} aspect={2.2} priority class="cover" />}
+  <div class="editorial-copy">
+    {blocks.map((block,index) => {
+      const heading = block.match(/^#{1,6}\s+([^\n]+)$/)
+      return <Fragment>
+        {(plan.body.get(index + ':before') ?? []).map(io => <ImageObject {io} />)}
+        {block !== page.summary && (heading ? <h2 set:html={inline(heading[1])} /> : <p set:html={inline(block)} />)}
+        {(plan.body.get(index + ':after') ?? []).map(io => <ImageObject {io} />)}
+      </Fragment>
+    })}
+  </div>
+  {!s && collectionStories.length > 0 && <section class="section-space">
+    <div class="section-head"><h2>Stories</h2><span>{collectionStories.length} {collectionStories.length === 1 ? 'Story' : 'Stories'}</span></div>
+    <div class="tile-grid">{collectionStories.map(({s, href}) => <Tile {href} photo={coverOf(s)} title={titleOf(s)} detail={s.summary}/>)}</div>
+  </section>}
+  {plan.end.map(io => <ImageObject {io} />)}
+  {s && !plan.end.length && !plan.body.size && page.members?.length > 0 && <section class="section-space"><h2>Photographs</h2><Gallery items={page.members.map(photoId=>({photoId}))} context={page} /></section>}
+</Base>

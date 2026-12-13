@@ -1,0 +1,86 @@
+name: Deploy IO site
+description: Build and publish the selected snapshot to the IO Worker
+inputs:
+  publish-id:
+    required: false
+    description: Facets Publish ID processed by this job
+  operation:
+    required: true
+    description: Publish or Rollback
+  cloudflare-token:
+    required: true
+    description: Cloudflare Workers deploy token
+  cloudflare-account:
+    required: true
+    description: Cloudflare account ID
+  github-token:
+    required: true
+    description: Token for updating the deployment check
+runs:
+  using: composite
+  steps:
+    - name: Check and build
+      shell: bash
+      run: |
+        npm run check
+        npm run build
+
+    - name: Commit accepted content
+      if: inputs.publish-id != ''
+      id: content
+      shell: bash
+      env:
+        PUBLISH_ID: ${{ inputs.publish-id }}
+        OPERATION: ${{ inputs.operation }}
+      run: |
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add -A -- content
+        if [ "$OPERATION" = Publish ]; then
+          git add -A -- incoming
+        fi
+        git commit -m "$OPERATION $PUBLISH_ID: IO delivery"
+        git tag "publish-$PUBLISH_ID"
+        git push --atomic origin HEAD:refs/heads/main "refs/tags/publish-$PUBLISH_ID"
+        echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+    - name: Deploy IO Worker
+      id: deploy
+      uses: cloudflare/wrangler-action@v4
+      with:
+        apiToken: ${{ inputs.cloudflare-token }}
+        accountId: ${{ inputs.cloudflare-account }}
+        wranglerVersion: '4'
+        command: deploy
+
+    - name: Find the active publish commit on a retry
+      id: retry
+      if: always() && inputs.publish-id == ''
+      shell: bash
+      run: |
+        if [ -f content/published.json ]; then
+          id=$(node -p "require('./content/published.json').latest")
+          if sha=$(git rev-parse --verify "refs/tags/publish-$id^{commit}" 2>/dev/null); then
+            echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          fi
+        fi
+
+    - name: Report the deployment on the accepted content commit
+      if: always() && (steps.content.outputs.sha != '' || steps.retry.outputs.sha != '')
+      uses: actions/github-script@v7
+      env:
+        DEPLOY_OUTCOME: ${{ steps.deploy.outcome }}
+        CONTENT_SHA: ${{ steps.content.outputs.sha || steps.retry.outputs.sha }}
+      with:
+        github-token: ${{ inputs.github-token }}
+        script: |
+          const success = process.env.DEPLOY_OUTCOME === 'success'
+          await github.rest.checks.create({
+            ...context.repo,
+            name: 'Cloudflare Worker deployment',
+            head_sha: process.env.CONTENT_SHA,
+            status: 'completed',
+            conclusion: success ? 'success' : 'failure',
+            details_url: context.serverUrl + '/' + context.repo.owner + '/' + context.repo.repo + '/actions/runs/' + context.runId,
+            output: { title: success ? 'IO site deployed' : 'IO deployment failed', summary: 'See the deployment step for details.' },
+          })

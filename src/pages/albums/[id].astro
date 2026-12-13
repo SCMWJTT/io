@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro'
+import Gallery from '../../components/Gallery.astro'
+import Tile from '../../components/Tile.astro'
+import { albums, albumHref, coverOf, stories, titleOf } from '../../lib/content.mjs'
+export function getStaticPaths() {
+  return albums.map(a => ({params:{id:a.id},props:{a}}))
+}
+const { a } = Astro.props
+const children = albums.filter(n => n.parent === a.id)
+const linked = stories.filter(({c,s}) => a.stories?.some(ref => ref.collection === c.id && ref.story === s.id))
+---
+<Base title={a.label}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/albums/">Albums</a></nav>
+  <header class="page-heading compact"><h1>{a.label}</h1>{a.description && <p>{a.description}</p>}</header>
+  {a.members.length > 0 && <Gallery items={a.members.map(photoId=>({photoId}))} />}
+  {children.length > 0 && <section class="section-space"><h2>Sub-albums</h2><div class="tile-grid">{children.map(child => <Tile href={albumHref(child)} photo={coverOf(child)} title={child.label} />)}</div></section>}
+  {linked.length > 0 && <section class="section-space"><h2>Stories</h2><div class="tile-grid">{linked.map(({s,href}) => <Tile {href} photo={coverOf(s)} title={titleOf(s)} />)}</div></section>}
+</Base>

@@ -1,0 +1,25 @@
+---
+import { photos, captionFor, position, photoHref, imageSrc } from '../lib/content.mjs'
+const { items, context, title = 'Atlas', expanded = false } = Astro.props
+const entries = items.flatMap(item => {
+  const p = photos.get(item.photoId)
+  const pt = position(p)
+  if (!pt || !imageSrc(p)) return []
+  const copy = captionFor(p, item, context)
+  return [{ p, pt, copy }]
+})
+---
+{entries.length > 0 && <section class:list={['map-panel', { 'atlas-map':expanded }]} data-map-panel aria-label={title}>
+  <div class="map-heading">
+    <div><h2>{title}</h2><p>{entries.length} positioned {entries.length === 1 ? 'photograph' : 'photographs'}</p></div>
+    {!expanded && <button type="button" data-map-expand hidden aria-expanded="false">Expand map ↗</button>}
+  </div>
+  <div class="map-canvas" data-map-canvas hidden aria-label={title + ' map'}></div>
+  <details class="map-list" open><summary>Photographs on this map</summary>
+    <ul data-view-group>
+      {entries.map(({ pt, p, copy }) => <li>
+        <a href={photoHref(p.id)} data-view-photo data-lat={pt[0]} data-lon={pt[1]} data-src={imageSrc(p,1600)} data-alt={copy.alt} data-caption={copy.caption || copy.title || copy.alt}>{copy.title || copy.alt || p.id}</a>
+      </li>)}
+    </ul>
+  </details>
+</section>}

@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro'
+import Picture from '../../components/Picture.astro'
+import Gallery from '../../components/Gallery.astro'
+import Tile from '../../components/Tile.astro'
+import Map from '../../components/Map.astro'
+import { features, collections, collectionHref, albums, albumHref, coverOf, photos, imageSrc, captionFor, photoHref, inline, titleOf } from '../../lib/content.mjs'
+import { paragraphs } from '../../lib/io.mjs'
+export function getStaticPaths() {
+  return features.map(f => ({params:{slug:f.slug},props:{f}}))
+}
+const { f } = Astro.props
+const cover = coverOf(f)
+const related = collections.find(c => c.id === (typeof f.series === 'string' ? f.series : f.topics?.series?.[0]))
+const blocks = paragraphs(f.body)
+---
+<Base title={f.title}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/features/">Features</a>{related && <><span aria-hidden="true">/</span><a href={collectionHref(related)}>{titleOf(related)}</a></>}</nav>
+  <article>
+    <header class="page-heading compact"><p class="kicker">Feature</p><h1>{f.title}</h1>{f.subtitle && <p>{f.subtitle}</p>}{f.author && <p class="byline">{f.author}</p>}</header>
+    {cover && <Picture photo={cover} aspect={2.1} priority class="cover" />}
+    <div class="editorial-copy feature-copy">
+      {blocks.map(block => {
+        const heading = block.match(/^#{1,6}\s+([^\n]+)$/)
+        const photoMatch = block.match(/^\{\{photo(?:-wide|-full)?\s+([A-Za-z0-9_-]+)(?:\s+"([^"]*)")?\s*\}\}$/)
+        const ids = block.match(/^\{\{(?:photos|gallery)\s+([A-Za-z0-9_\s-]+)\}\}$/)?.[1]?.trim().split(/\s+/)
+        const refMatch = block.match(/^\{\{(series|album)\s+([A-Za-z0-9_-]+)(?:\s+grid=(\d+))?\s*\}\}$/)
+        const map = block.match(/^\{\{map\s+(series|nodes)=([A-Za-z0-9_-]+)\s*\}\}$/)
+        if (photoMatch) {
+          const photo = photos.get(photoMatch[1])
+          if (!photo) return null
+          const copy = captionFor(photo)
+          const caption = photoMatch[2] || copy.caption || copy.title
+          return <figure data-view-group><a class="photo-link" href={photoHref(photo.id)} data-view-photo data-src={imageSrc(photo,1600)} data-alt={copy.alt} data-caption={caption || copy.alt}><Picture {photo} /></a>{caption && <figcaption>{caption}</figcaption>}</figure>
+        }
+        if (ids) return <Gallery items={ids.map(photoId => ({photoId}))} />
+        if (refMatch) {
+          const isAlbum = refMatch[1] === 'album'
+          const source = (isAlbum ? albums : collections).find(item => item.id === refMatch[2])
+          if (!source) return null
+          if (isAlbum && refMatch[3]) return <Gallery items={source.members.slice(0,Number(refMatch[3])).map(photoId => ({photoId}))} />
+          return <Tile href={(isAlbum ? albumHref : collectionHref)(source)} photo={coverOf(source)} title={titleOf(source)} />
+        }
+        if (map) {
+          const source = (map[1] === 'series' ? collections : albums).find(item => item.id === map[2])
+          return source && <Map items={source.members.map(photoId => ({photoId}))} title={titleOf(source)} />
+        }
+        if (/^\{\{[\s\S]*\}\}$/.test(block)) return null
+        return heading ? <h2 set:html={inline(heading[1])} /> : <p set:html={inline(block)} />
+      })}
+    </div>
+  </article>
+</Base>

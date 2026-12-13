@@ -1,0 +1,35 @@
+name: Receive and deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+concurrency:
+  group: io-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+  checks: write
+jobs:
+  receive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Receive Facets delivery
+        id: delivery
+        run: node scripts/delivery.mjs
+      - uses: ./.github/actions/deploy-io
+        with:
+          publish-id: ${{ steps.delivery.outputs.publish_id }}
+          operation: Publish
+          cloudflare-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare-account: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          github-token: ${{ github.token }}

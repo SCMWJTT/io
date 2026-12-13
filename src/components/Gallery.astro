@@ -1,0 +1,18 @@
+---
+import Picture from './Picture.astro'
+import { captionFor, imageSrc, photos, photoHref } from '../lib/content.mjs'
+const { items, context, sequence = false } = Astro.props
+const ordered = items.flatMap(item => {
+  const photo = photos.get(item.photoId)
+  return photo && imageSrc(photo) ? [{photo, item, copy:captionFor(photo, item, context)}] : []
+})
+---
+<div class:list={['gallery', { sequence }]} data-view-group>
+  {ordered.map(({photo, item, copy}, index) => <figure>
+    <a class="photo-link" href={photoHref(photo.id)} data-view-photo data-src={imageSrc(photo,1600)} data-alt={copy.alt} data-caption={copy.caption || copy.title || copy.alt}>
+      <Picture photo={photo} item={item} context={context} aspect={sequence ? undefined : 1.45} />
+      <span class="photo-open" aria-hidden="true">↗</span>
+    </a>
+    {sequence && <figcaption><span>{String(index + 1).padStart(2,'0')}</span> {copy.caption || copy.title}</figcaption>}
+  </figure>)}
+</div>

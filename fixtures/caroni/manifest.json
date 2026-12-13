@@ -1,0 +1,388 @@
+{
+  "format": "facets-export/1",
+  "standard": "1.6",
+  "site": {
+    "key": "io-sample"
+  },
+  "images": {
+    "store": "repository",
+    "sizes": [
+      600,
+      1200,
+      1600
+    ]
+  },
+  "imageObjects": {
+    "standard": "0.1",
+    "objects": [
+      {
+        "id": "IO-SAMPLE-POSTER",
+        "revision": 1,
+        "type": "gallery-poster",
+        "owner": {
+          "kind": "site"
+        },
+        "placement": {
+          "slot": "lead",
+          "order": 0
+        },
+        "items": [
+          {
+            "photoId": "CABS-00013",
+            "crop": [
+              0,
+              0.08,
+              1,
+              0.87
+            ],
+            "keep": [
+              0.55,
+              0.66,
+              0.35,
+              0.22
+            ]
+          }
+        ],
+        "destination": {
+          "kind": "collection",
+          "collectionId": "SER-IO-CARONI"
+        },
+        "text": {
+          "headline": "Where the ibis return",
+          "deck": "An evening among the mangroves of Caroni, Trinidad.",
+          "actionLabel": "Explore the Collection"
+        },
+        "layout": "overlay"
+      },
+      {
+        "id": "IO-SAMPLE-CARD",
+        "revision": 1,
+        "type": "story-card",
+        "owner": {
+          "kind": "site"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 0
+        },
+        "items": [
+          {
+            "photoId": "CABS-00013",
+            "crop": [
+              0.28,
+              0.25,
+              0.57,
+              0.72
+            ]
+          }
+        ],
+        "destination": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p3"
+        },
+        "text": {
+          "headline": "After the light",
+          "summary": "The final flight over the canopy."
+        }
+      },
+      {
+        "id": "IO-SAMPLE-FLIGHT",
+        "revision": 1,
+        "type": "full-width",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p1"
+        },
+        "placement": {
+          "slot": "lead",
+          "order": 0
+        },
+        "items": [
+          {
+            "photoId": "CABS-00015",
+            "crop": [
+              0,
+              0.13,
+              1,
+              0.72
+            ],
+            "keep": [
+              0.2,
+              0.32,
+              0.65,
+              0.32
+            ]
+          }
+        ],
+        "text": {
+          "caption": "A flock crosses open water with the mangrove behind it."
+        },
+        "fade": "bottom"
+      },
+      {
+        "id": "IO-SAMPLE-SEQUENCE",
+        "revision": 1,
+        "type": "photo-sequence",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p1"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 0
+        },
+        "items": [
+          {
+            "photoId": "CABS-00001",
+            "caption": "High over the swamp"
+          },
+          {
+            "photoId": "CABS-00006",
+            "caption": "Dropping toward the canopy"
+          },
+          {
+            "photoId": "CABS-00016",
+            "caption": "Low across the channel"
+          }
+        ],
+        "text": {
+          "headline": "From the open sky to the channel"
+        }
+      },
+      {
+        "id": "IO-SAMPLE-FLIGHT-GRID",
+        "revision": 1,
+        "type": "gallery-grid",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p1"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 1
+        },
+        "source": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p1"
+        },
+        "text": {
+          "headline": "The flight photographs"
+        }
+      },
+      {
+        "id": "IO-SAMPLE-ROOST-CARD",
+        "revision": 1,
+        "type": "story-card",
+        "owner": {
+          "kind": "collection",
+          "collectionId": "SER-IO-CARONI"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 1
+        },
+        "items": [
+          {
+            "photoId": "CABS-00007"
+          }
+        ],
+        "destination": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p2"
+        },
+        "text": {
+          "headline": "Inside the roost",
+          "summary": "See how the photographs reveal the birds in the canopy."
+        }
+      },
+      {
+        "id": "IO-SAMPLE-MAP",
+        "revision": 1,
+        "type": "map-inset",
+        "owner": {
+          "kind": "collection",
+          "collectionId": "SER-IO-CARONI"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 3
+        },
+        "text": {
+          "headline": "Along the Caroni channel"
+        }
+      },
+      {
+        "id": "IO-SAMPLE-COLLECTION-GRID",
+        "revision": 1,
+        "type": "gallery-grid",
+        "owner": {
+          "kind": "collection",
+          "collectionId": "SER-IO-CARONI"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 4
+        },
+        "source": {
+          "kind": "collection",
+          "collectionId": "SER-IO-CARONI"
+        },
+        "text": {
+          "headline": "Photographs from the Collection"
+        }
+      },
+      {
+        "id": "IO-SAMPLE-ROOST-INSET",
+        "revision": 1,
+        "type": "inset-image",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p2"
+        },
+        "placement": {
+          "slot": "body",
+          "order": 0,
+          "anchor": {
+            "quote": "The trees look quiet until the eye learns where to look.",
+            "side": "after"
+          }
+        },
+        "items": [
+          {
+            "photoId": "CABS-00009",
+            "crop": [
+              0.15,
+              0.2,
+              0.68,
+              0.6
+            ]
+          }
+        ],
+        "text": {
+          "caption": "Red plumage breaks through the dense foliage."
+        },
+        "side": "end"
+      },
+      {
+        "id": "IO-SAMPLE-CANOPY",
+        "revision": 1,
+        "type": "annotated-detail",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p2"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 1
+        },
+        "items": [
+          {
+            "photoId": "CABS-00014",
+            "marks": [
+              {
+                "shape": "point",
+                "at": [
+                  0.46,
+                  0.4
+                ],
+                "label": "Outer branches",
+                "note": "Scan the edge of the canopy for birds against the gaps in the leaves."
+              },
+              {
+                "shape": "rect",
+                "box": [
+                  0.52,
+                  0.35,
+                  0.34,
+                  0.38
+                ],
+                "label": "Mangrove cover",
+                "note": "The birds become harder to distinguish deeper in the foliage."
+              }
+            ]
+          }
+        ],
+        "text": {
+          "caption": "Reading the roost"
+        }
+      },
+      {
+        "id": "IO-SAMPLE-DUSK-INSET",
+        "revision": 1,
+        "type": "inset-image",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p3"
+        },
+        "placement": {
+          "slot": "body",
+          "order": 0,
+          "anchor": {
+            "quote": "The last birds flew out of the western sky.",
+            "side": "after"
+          }
+        },
+        "items": [
+          {
+            "photoId": "CABS-00013",
+            "crop": [
+              0.36,
+              0.52,
+              0.46,
+              0.4
+            ]
+          }
+        ],
+        "text": {
+          "caption": "The same frame as the home-page poster, cropped for this passage."
+        },
+        "side": "start"
+      },
+      {
+        "id": "IO-SAMPLE-DUSK-POSTER",
+        "revision": 1,
+        "type": "gallery-poster",
+        "owner": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p3"
+        },
+        "placement": {
+          "slot": "end",
+          "order": 1
+        },
+        "items": [
+          {
+            "photoId": "CABS-00010",
+            "keep": [
+              0.05,
+              0.22,
+              0.91,
+              0.66
+            ]
+          }
+        ],
+        "destination": {
+          "kind": "story",
+          "collectionId": "SER-IO-CARONI",
+          "storyId": "p1"
+        },
+        "text": {
+          "headline": "Follow the evening flight",
+          "deck": "See the photographs in sequence."
+        },
+        "layout": "overlay"
+      }
+    ]
+  },
+  "recordHashes": {}
+}

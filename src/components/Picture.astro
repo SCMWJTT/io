@@ -1,0 +1,15 @@
+---
+import { captionFor, imageSrc } from '../lib/content.mjs'
+import { framing } from '../lib/io.mjs'
+const { photo, item, context, aspect, priority = false, class: extra, frame: supplied, decorative = false } = Astro.props
+const frame = supplied ?? (photo && framing(item, photo, aspect))
+const copy = captionFor(photo, item, context)
+const [x, y, w, h] = frame ?? [0, 0, 1, 1]
+const ratio = photo ? (photo.width * w) / (photo.height * h) || 1.5 : 1.5
+const style = { '--media-aspect': ratio, '--img-width': 100 / w + '%', '--img-height':100 / h + '%', '--img-x': -100 * x / w + '%', '--img-y': -100 * y / h + '%' }
+---
+{photo && imageSrc(photo) && <span class:list={['picture', extra]} style={style}>
+  <img src={imageSrc(photo, priority ? 1600 : 1200)} width={photo.width} height={photo.height}
+    alt={decorative ? '' : copy.alt} loading={priority ? 'eager' : 'lazy'} decoding="async" fetchpriority={priority ? 'high' : undefined} />
+  <slot />
+</span>}

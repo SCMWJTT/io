@@ -1,0 +1,274 @@
+[
+  {
+    "id": "CABS-00001",
+    "width": 1568,
+    "height": 972,
+    "imageHash": "sha256:8950b50da3dcd1a9a23a4c5a7afe2b1b3996788b0d8d8d070f35e5edbfca0843",
+    "title": "",
+    "alt": "Seven red ibis flying high in a clear, deep blue evening sky.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    }
+  },
+  {
+    "id": "CABS-00003",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:694fc483427e3b67f51b99d60bdbf0930d78465c1c2cb8eb1aa38e3a534bcb04",
+    "title": "",
+    "alt": "Wide channel of blue water before a mangrove shore, with four small red ibis flying in front of the trees.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5973,
+      "lon": -61.4548
+    }
+  },
+  {
+    "id": "CABS-00004",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:8e6593940584bcd15b3a1f282a04d1167daa0358f7aa9917e99b27285b52277d",
+    "title": "",
+    "alt": "Mangrove shore along a broad channel; three red ibis fly past and two white egrets perch in the trees.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5973,
+      "lon": -61.4548
+    }
+  },
+  {
+    "id": "CABS-00006",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:abcb33bc234f1e489b2ec3c78d5919a0ef5659d11075a7424ec6377feebb61c7",
+    "title": "Dropping into the mangrove",
+    "alt": "Flock of scarlet ibis in a blue sky, some dropping into the tops of mangrove trees below.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5973,
+      "lon": -61.4549
+    }
+  },
+  {
+    "id": "CABS-00007",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:5a647243ae2687d13b5b948729c014f679f09298b7b07d0f88c0619abbfe49ca",
+    "title": "",
+    "alt": "Dozens of red ibis perched across a sunlit bank of mangrove above a strip of blue water.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5972,
+      "lon": -61.4549
+    }
+  },
+  {
+    "id": "CABS-00009",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:b5714877a9fc257d5800bc2384d0bebfd3833f8f928ca1bbc798f4c7413a6cce",
+    "title": "",
+    "alt": "Bright red ibis scattered through dense green mangrove foliage at the water's edge.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5973,
+      "lon": -61.455
+    }
+  },
+  {
+    "id": "CABS-00010",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:210315f20a8bf5118884f55a9fec949c2470e8e6265240fa7b4aa7716143ac48",
+    "title": "Last light, last arrivals",
+    "alt": "Ibis seen almost as silhouettes flying above treetops, with orange-lit clouds below a blue dusk sky.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5972,
+      "lon": -61.455
+    }
+  },
+  {
+    "id": "CABS-00012",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:8a586ea96dbfa1878be0fddb3ffcccffccbd0d5fba6b3c35713d9e66fe48b855",
+    "title": "",
+    "alt": "Eight scarlet ibis flying low in front of a wall of yellow-green mangrove above water.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5972,
+      "lon": -61.455
+    }
+  },
+  {
+    "id": "CABS-00013",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:fdd26dfd3aa4f003e851e3fa37b4b76dbd9a154faf78e90ae5bed73545c7f75d",
+    "title": "",
+    "alt": "Three ibis flying in line beneath large pink and orange evening clouds above dark trees.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5972,
+      "lon": -61.455
+    }
+  },
+  {
+    "id": "CABS-00014",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:6f35ec714d78e25254e3bc6ed7efa71a1d7c86f14eb94927473858bc5f3fbfa6",
+    "title": "",
+    "alt": "Over a hundred red ibis perched and landing in a mangrove thicket beside the water.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5973,
+      "lon": -61.4549
+    }
+  },
+  {
+    "id": "CABS-00015",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:1c6b05f70b620656f471664809072e0aeb4b0f84df748d1ce3fee22dceebd7fb",
+    "title": "Low over the water at day's end",
+    "alt": "Flock of scarlet ibis flying over open water in front of green mangrove, with misty hills behind.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5972,
+      "lon": -61.4549
+    }
+  },
+  {
+    "id": "CABS-00016",
+    "width": 1568,
+    "height": 1045,
+    "imageHash": "sha256:7521d2820046a64b60cd58597277912f0158eda12b50effb2930964f6e850744",
+    "title": "",
+    "alt": "Close flock of scarlet ibis flying low over rippled blue water in front of mangrove, black wing tips visible.",
+    "rights": {
+      "credit": "Wilmark Johnatty"
+    },
+    "facets": {
+      "subject": [
+        "scarlet-ibis"
+      ],
+      "place": [
+        "caroni"
+      ]
+    },
+    "position": {
+      "lat": 10.5972,
+      "lon": -61.4549
+    }
+  }
+]

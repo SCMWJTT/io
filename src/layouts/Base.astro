@@ -1,0 +1,54 @@
+---
+import '../styles/site.css'
+const { title = 'Image Objects', description = 'Editorial photography from Cynmark.', wide = false } = Astro.props
+const links = [['/collections/', 'Collections'], ['/albums/', 'Albums'], ['/atlas/', 'Atlas'], ['/features/', 'Features']]
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#f5f2e9" />
+  <title>{title === 'Image Objects' ? 'Image Objects · Cynmark' : title + ' · Image Objects'}</title>
+  <link rel="icon" href="/favicon.svg" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" href="/" aria-label="Image Objects home">
+        <span class="brand-mark" aria-hidden="true">IO<span>.</span></span>
+        <span class="brand-name">Image<br />Objects</span>
+      </a>
+      <nav aria-label="Main navigation">
+        {links.map(([href, label]) => <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'true' : undefined}>{label}</a>)}
+      </nav>
+      <a class="mast-index" href="/objects/">IO index <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" class:list={{ wrap: !wide }}><slot /></main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">IO<span>.</span></span><span>Image Objects</span></a>
+      <span>© Cynmark Systems Limited</span>
+      <a href="/objects/">Image Object index ↗</a>
+    </div>
+  </footer>
+  <dialog id="photo-viewer" class="viewer" aria-label="Photo viewer">
+    <div class="viewer-toolbar">
+      <p data-view-count aria-live="polite"></p>
+      <button type="button" data-view-close>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="viewer-stage">
+      <button type="button" data-view-prev aria-label="Previous photograph">‹</button>
+      <img data-view-img alt="" />
+      <button type="button" data-view-next aria-label="Next photograph">›</button>
+    </div>
+    <p class="viewer-caption" data-view-caption aria-live="polite"></p>
+  </dialog>
+  <script>
+    import '../lib/interactions.js'
+  </script>
+</body>
+</html>

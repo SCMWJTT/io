@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro'
+import ImageObject from '../components/ImageObject.astro'
+import Tile from '../components/Tile.astro'
+import { albums, collections, coverOf, features, photos, position, planFor, titleOf, usingSample } from '../lib/content.mjs'
+const plan = planFor('/')
+const poster = plan.lead.find(io => io.type === 'gallery-poster')
+const collection = collections[0]
+const album = albums[0]
+const feature = features[0]
+const mapPhoto = usingSample ? photos.get('CABS-00003') : [...photos.values()].find(position)
+const cards = [
+  { href:'/collections/', label:'Collections', photo:coverOf(collection), title:collection ? titleOf(collection) : 'Browse Collections' },
+  { href:'/albums/', label:'Albums', photo:coverOf(album), title:album?.label || 'Browse Albums' },
+  { href:'/atlas/', label:'Atlas', photo:mapPhoto, title:usingSample ? 'The Caroni channel' : 'Explore by location' },
+  { href:'/features/', label:'Features', photo:coverOf(feature), title:feature?.title || 'Read Features' },
+]
+---
+<Base wide>
+  {poster ? <ImageObject io={poster} hero /> : <div class="wrap page-heading"><p class="kicker">Cynmark</p><h1>Image Objects</h1><p>Explore our photographs through Collections, Albums, maps and Features.</p>{plan.lead.map(io => <ImageObject {io} />)}</div>}
+  <div class="wrap">
+    <section class="home-browse section-space">
+      <div class="section-head"><h2>Explore the site</h2>{usingSample && <span class="sample-tag">Caroni at dusk · Sample delivery</span>}</div>
+      <div class="home-grid">{cards.map(card => <Tile {...card} aspect={1.5} />)}</div>
+    </section>
+    {plan.end.length > 0 && <div class="home-objects section-space">{plan.end.map(io => <ImageObject {io} homeCard />)}</div>}
+  </div>
+</Base>

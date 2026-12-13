@@ -1,0 +1,40 @@
+name: Roll back
+on:
+  workflow_dispatch:
+    inputs:
+      to:
+        description: Earlier Facets Publish ID
+        required: true
+        type: string
+concurrency:
+  group: io-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+  checks: write
+jobs:
+  rollback:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Restore an earlier delivery
+        id: delivery
+        env:
+          ROLLBACK_TO: ${{ inputs.to }}
+        run: node scripts/rollback.mjs
+      - uses: ./.github/actions/deploy-io
+        with:
+          publish-id: ${{ steps.delivery.outputs.publish_id }}
+          operation: Rollback
+          cloudflare-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare-account: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          github-token: ${{ github.token }}

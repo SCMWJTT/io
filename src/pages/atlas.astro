@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro'
+import Map from '../components/Map.astro'
+import { photos, position } from '../lib/content.mjs'
+const items = [...photos.values()].filter(position).map(p => ({ photoId:p.id }))
+---
+<Base title="Atlas">
+  <header class="page-heading"><h1>Atlas</h1><p>Open a photograph from its published location.</p></header>
+  {items.length ? <Map {items} expanded title="Photograph locations" /> : <p class="empty">This delivery has no positioned photographs.</p>}
+</Base>

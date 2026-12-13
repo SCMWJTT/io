@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro'
+import Picture from '../../components/Picture.astro'
+import { photos, albums, albumHref, imageSrc } from '../../lib/content.mjs'
+export function getStaticPaths() {
+  return [...photos.values()].map(photo => ({params:{id:photo.id},props:{photo}}))
+}
+const { photo } = Astro.props
+const title = photo.title || photo.alt || photo.id
+const related = albums.filter(a => a.members.includes(photo.id))
+---
+<Base {title}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/albums/">Albums</a></nav>
+  <header class="page-heading compact"><p class="kicker">Photograph</p><h1 class="photo-title">{title}</h1></header>
+  <figure><a href={imageSrc(photo,1600)} class="photo-link"><Picture {photo} priority /></a>
+    {(photo.caption || photo.rights?.credit) && <figcaption>{photo.caption}{photo.caption && photo.rights?.credit && ' · '}{photo.rights?.credit}</figcaption>}
+  </figure>
+  {related.length > 0 && <p class="related-albums">{related.map(a => <a href={albumHref(a)}>{a.label} ↗</a>)}</p>}
+</Base>

@@ -1,0 +1,73 @@
+---
+import Picture from './Picture.astro'
+import Gallery from './Gallery.astro'
+import Map from './Map.astro'
+import { framing, overlayFits, box } from '../lib/io.mjs'
+import { captionFor, photos, imageSrc, photoHref } from '../lib/content.mjs'
+const { io, hero = false, homeCard = false } = Astro.props
+const { items, type, text = {}, context, destinationHref } = io
+const item = items[0]
+const photo = photos.get(item.photoId)
+const copy = captionFor(photo, item, context)
+const fullFrame = framing(item, photo, type === 'gallery-poster' || type === 'full-width' ? (hero ? 2.1 : 1.9) : undefined)
+const fade = ['left', 'right', 'top', 'bottom'].includes(io.fade) && overlayFits(item.keep, fullFrame, io.fade) ? io.fade : ''
+const overlaySide = overlayFits(item.keep, fullFrame, 'left') ? 'left' : overlayFits(item.keep, fullFrame, 'right') ? 'right' : ''
+const layout = io.layout === 'split' ? 'split' : io.layout !== 'below' && overlaySide ? 'overlay' : 'below'
+const Heading = hero ? 'h1' : 'h2'
+const marks = (Array.isArray(item.marks) ? item.marks : []).flatMap((mark, index) => {
+  const geometry = mark.shape === 'rect' ? box(mark.box) : null
+  const point = geometry ?? (mark.shape === 'point' && mark.at?.length === 2 && mark.at.every(v => Number.isFinite(v) && v >= 0 && v <= 1) ? mark.at : null)
+  if (!point) return []
+  const [fx,fy,fw,fh] = fullFrame
+  const [x,y,w,h] = point
+  if (x > fx+fw || y > fy+fh || x+(w??0) < fx || y+(h??0) < fy) return []
+  const left = Math.max(x,fx)
+  const top = Math.max(y,fy)
+  return [{...mark, number:index+1, style:{ left:(left-fx)/fw*100+'%', top:(top-fy)/fh*100+'%',
+    ...(geometry ? { width:(Math.min(x+w,fx+fw)-left)/fw*100+'%', height:(Math.min(y+h,fy+fh)-top)/fh*100+'%' } : {}) }}]
+})
+---
+<section id={io.id} class:list={['io', type, { 'io-hero':hero, 'home-card':homeCard }, type === 'inset-image' && 'inset-' + (io.side || 'auto')]} aria-label={text.headline || undefined}>
+  {type === 'gallery-poster' && <div class:list={['poster', layout, 'overlay-' + overlaySide]}>
+    <Picture photo={photo} item={item} context={context} frame={fullFrame} priority={hero} />
+    <div class="poster-copy">
+      {hero && <p class="kicker">Image Objects <span aria-hidden="true">/</span> Collections</p>}
+      <Heading>{text.headline || copy.title || copy.alt || 'Explore the gallery'}</Heading>
+      {text.deck && <p class="poster-deck">{text.deck}</p>}
+      {destinationHref && <a class="button" href={destinationHref}>{text.actionLabel || 'Explore gallery'} <span aria-hidden="true">↗</span></a>}
+    </div>
+    {hero && photo.rights?.credit && layout === 'overlay' && <span class="hero-credit">Photography · {photo.rights.credit}</span>}
+  </div>}
+  {type === 'full-width' && <figure class:list={['full-figure', fade && 'fade-' + fade]}>
+    <Picture photo={photo} item={item} context={context} frame={fullFrame} priority={io.placement.slot === 'lead'} />
+    {(text.caption || copy.caption) && <figcaption>{text.caption || copy.caption}</figcaption>}
+  </figure>}
+  {type === 'inset-image' && <figure data-view-group>
+    <a class="photo-link" href={photoHref(photo.id)} data-view-photo data-src={imageSrc(photo,1600)} data-alt={copy.alt} data-caption={text.caption || copy.caption || copy.alt}>
+      <Picture photo={photo} item={item} context={context} />
+      <span class="photo-open" aria-hidden="true">↗</span>
+    </a>
+    {(text.caption || copy.caption) && <figcaption>{text.caption || copy.caption}</figcaption>}
+  </figure>}
+  {type === 'story-card' && <article class="story-card-inner">
+    {destinationHref ? <a href={destinationHref} class="story-card-cover"><Picture photo={photo} item={item} context={context} aspect={1} /><span aria-hidden="true">↗</span></a> : <Picture photo={photo} item={item} context={context} aspect={1} />}
+    <div><p class="kicker">Story</p><h2>{destinationHref ? <a href={destinationHref}>{text.headline || copy.title || 'Open Story'}</a> : text.headline || copy.title || 'Story'}</h2>
+    {text.summary && <p>{text.summary}</p>}</div>
+  </article>}
+  {(type === 'gallery-grid' || type === 'photo-sequence') && <>
+    {text.headline && <h2>{text.headline}</h2>}
+    {(text.deck || text.caption) && <p class="io-intro">{text.deck || text.caption}</p>}
+    <Gallery items={items} context={context} sequence={type === 'photo-sequence'} />
+  </>}
+  {type === 'annotated-detail' && <figure class="annotated">
+    {text.caption && <h2>{text.caption}</h2>}
+    <Picture photo={photo} item={item} context={context} frame={fullFrame}>
+      {marks.map(mark => <span aria-hidden="true" class:list={['mark', mark.shape]} style={mark.style}><b>{mark.number}</b></span>)}
+    </Picture>
+    <figcaption>
+      {marks.length > 0 && <ol>{marks.map(mark => <li value={mark.number}><strong>{mark.label || 'Detail ' + mark.number}</strong>{mark.note && <p>{mark.note}</p>}</li>)}</ol>}
+      {copy.caption && <p>{copy.caption}</p>}
+    </figcaption>
+  </figure>}
+  {type === 'map-inset' && <Map {items} {context} title={text.headline || 'Explore the map'} />}
+</section>

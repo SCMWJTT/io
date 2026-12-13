@@ -1,0 +1,15 @@
+---
+import Picture from './Picture.astro'
+const { href, photo, title, detail, label, aspect = 1.45 } = Astro.props
+---
+<a class="tile" href={href}>
+  {photo && <Picture {photo} {aspect} decorative />}
+  <div class="tile-copy">
+    <div>
+      {label && <p class="kicker">{label}</p>}
+      <h2>{title}</h2>
+      {detail && <p class="tile-detail">{detail}</p>}
+    </div>
+    <span class="tile-arrow" aria-hidden="true">↗</span>
+  </div>
+</a>

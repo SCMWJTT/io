@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro'
+import Tile from '../../components/Tile.astro'
+import { collections, collectionHref, coverOf, titleOf } from '../../lib/content.mjs'
+---
+<Base title="Collections">
+  <header class="page-heading"><h1>Collections</h1><p>Related Stories, told through photographs.</p></header>
+  <div class="tile-grid">{collections.map(c => <Tile href={collectionHref(c)} photo={coverOf(c)} title={titleOf(c)} detail={c.summary} />)}</div>
+  {!collections.length && <p class="empty">No Collections have arrived in this delivery.</p>}
+</Base>

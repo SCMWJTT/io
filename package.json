@@ -1,0 +1,19 @@
+{
+  "name": "cynmark-image-objects",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "astro": "5.18.2",
+    "leaflet": "1.9.4",
+    "js-yaml": "4.3.2"
+  }
+}

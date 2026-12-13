@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro'
+import Tile from '../../components/Tile.astro'
+import { features, featureHref, coverOf } from '../../lib/content.mjs'
+---
+<Base title="Features">
+  <header class="page-heading"><h1>Features</h1><p>Longer reads with photographs in context.</p></header>
+  <div class="tile-grid">{features.map(f => <Tile href={featureHref(f)} photo={coverOf(f)} title={f.title} detail={f.summary || f.subtitle} />)}</div>
+  {!features.length && <p class="empty">No published Features have arrived in this delivery.</p>}
+</Base>

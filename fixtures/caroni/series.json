@@ -1,0 +1,71 @@
+[
+  {
+    "id": "SER-IO-CARONI",
+    "slug": "caroni-at-dusk",
+    "title": "Caroni at dusk",
+    "summary": "A photographic record of the evening flight and roost in the Caroni mangroves.",
+    "cover": "CABS-00015",
+    "members": [
+      "CABS-00001",
+      "CABS-00003",
+      "CABS-00004",
+      "CABS-00006",
+      "CABS-00007",
+      "CABS-00009",
+      "CABS-00010",
+      "CABS-00012",
+      "CABS-00013",
+      "CABS-00014",
+      "CABS-00015",
+      "CABS-00016"
+    ],
+    "parts": [
+      {
+        "id": "p1",
+        "slug": "the-evening-flight",
+        "name": "The evening flight",
+        "summary": "Ibis follow the channels home as the light falls.",
+        "cover": "CABS-00015",
+        "members": [
+          "CABS-00001",
+          "CABS-00003",
+          "CABS-00004",
+          "CABS-00006",
+          "CABS-00010",
+          "CABS-00012",
+          "CABS-00013",
+          "CABS-00015",
+          "CABS-00016"
+        ],
+        "writeup": "The first birds are easy to miss. High over the mangroves, a line of ibis crosses a stretch of blue sky. Lower down, later arrivals skim the channel, where the red is easier to see against green.\n\nOver the course of the evening the open water becomes a flight path. The sequence follows the birds from the first high silhouettes to a flock skimming the channel."
+      },
+      {
+        "id": "p2",
+        "slug": "inside-the-roost",
+        "name": "Inside the roost",
+        "summary": "A closer look at the mangrove canopy.",
+        "cover": "CABS-00007",
+        "members": [
+          "CABS-00006",
+          "CABS-00007",
+          "CABS-00009",
+          "CABS-00014"
+        ],
+        "writeup": "The trees look quiet until the eye learns where to look. Scarlet birds are scattered through the canopy, some in the light and others almost lost among the leaves.\n\nAs the birds settle, the photographs shift from movement to detail. Look for small red shapes at different depths in the trees."
+      },
+      {
+        "id": "p3",
+        "slug": "after-the-light",
+        "name": "After the light",
+        "summary": "The last colour holds above the canopy.",
+        "cover": "CABS-00013",
+        "members": [
+          "CABS-00010",
+          "CABS-00013",
+          "CABS-00015"
+        ],
+        "writeup": "A dark tree line, a flight of birds and the last light over the swamp. At this distance the sky carries almost as much of the story as the birds."
+      }
+    ]
+  }
+]

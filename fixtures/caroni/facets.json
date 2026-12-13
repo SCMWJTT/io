@@ -1,0 +1,26 @@
+{
+  "trees": [
+    {
+      "key": "subject",
+      "label": "Subject"
+    },
+    {
+      "key": "place",
+      "label": "Place"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "scarlet-ibis",
+      "tree": "subject",
+      "label": "Scarlet ibis",
+      "cover": "CABS-00016"
+    },
+    {
+      "id": "caroni",
+      "tree": "place",
+      "label": "Caroni mangroves",
+      "cover": "CABS-00003"
+    }
+  ]
+}
