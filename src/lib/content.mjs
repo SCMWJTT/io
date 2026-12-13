@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import yaml from 'js-yaml'
-import { organize } from './io.mjs'
+import { ioStandards, organize } from './io.mjs'
 
 const current = existsSync('content/manifest.json')
 const folder = process.env.IO_DELIVERY_DIR ?? (current ? 'content' : 'fixtures/caroni')
@@ -79,7 +79,7 @@ export const position = p => {
 }
 const raw = manifest.imageObjects
 export const ioVersion = raw?.standard
-const { plans, notes } = organize(raw?.standard === '0.1' && Array.isArray(raw.objects) ? raw.objects : [], { owner, photos, position })
+const { plans, notes } = organize(ioStandards.includes(ioVersion) && Array.isArray(raw.objects) ? raw.objects : [], { owner, photos, position })
 export const diagnostics = notes
 export const planFor = path => plans.get(path) ?? { lead: [], body: new Map(), end: [] }
 

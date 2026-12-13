@@ -1,3 +1,5 @@
+export const ioStandards = ['0.1', '0.2']
+
 export const types = {
   'full-width': 'Full-width', 'gallery-poster': 'Gallery Poster', 'inset-image': 'Inset Image',
   'gallery-grid': 'Gallery Grid', 'story-card': 'Story Card', 'photo-sequence': 'Photo Sequence',
@@ -59,6 +61,58 @@ export function overlayFits(keep, frame, side) {
   if (side === 'right') return x + w <= left + width * .43
   if (side === 'top') return y >= top + height * .38
   return y + h <= top + height * .62
+}
+
+const edges = ['left', 'right', 'top', 'bottom']
+const textPositions = ['bottom-left', 'bottom-right', 'top-left', 'top-right', 'left', 'right', 'center']
+const overlayDirections = { left: 'to right', right: 'to left', top: 'to bottom', bottom: 'to top' }
+
+export function photoTextStyle(io, autoPosition) {
+  const position = textPositions.includes(io.textPosition) ? io.textPosition : autoPosition
+  if (!position) return null
+  const overlay = io.overlay ?? {}
+  const side = position.endsWith('right') ? 'right' : position.endsWith('left') ? 'left' : 'bottom'
+  const from = edges.includes(overlay.from) ? overlay.from : position.startsWith('top') ? 'top' : side
+  const light = overlay.colour === 'light'
+  const strength = Number.isFinite(overlay.strength) ? Math.min(1, Math.max(0, overlay.strength)) : .55
+  const tint = 'rgb(' + (light ? '255 253 244' : '19 30 24') + ' / ' + strength + ')'
+  let background = 'linear-gradient(' + overlayDirections[from] + ', ' + tint + ', transparent 70%)'
+  if (overlay.kind === 'none') background = 'none'
+  if (overlay.kind === 'solid') background = tint
+
+  const darkText = io.textTone === 'dark' || (io.textTone !== 'light' && light)
+  return {
+    position,
+    style: { '--io-overlay': background, '--io-text': darkText ? 'var(--dark)' : 'var(--light)' },
+  }
+}
+
+const isPoint = value => Array.isArray(value) && value.length === 2 &&
+  value.every(coordinate => Number.isFinite(coordinate) && coordinate >= 0 && coordinate <= 1)
+
+export function annotationMarks(marks, [fx, fy, fw, fh]) {
+  if (!Array.isArray(marks)) return []
+  const project = ([x, y]) => [(x - fx) / fw * 100, (y - fy) / fh * 100]
+  return marks.flatMap((mark, index) => {
+    const geometry = ['rect', 'circle'].includes(mark?.shape) ? box(mark.box) : null
+    const points = mark?.shape === 'arrow' ? [mark.from, mark.to] : mark?.points
+    const line = ['arrow', 'line'].includes(mark?.shape) && Array.isArray(points) &&
+      points.length >= 2 && points.length <= 200 && points.every(isPoint) ? points.map(project) : null
+    const anchor = geometry?.slice(0, 2) ?? (line ? points[0] : mark?.shape === 'point' && isPoint(mark.at) ? mark.at : null)
+    if (!anchor) return []
+
+    const [x, y] = project(anchor)
+    const rect = geometry && { x, y, width: geometry[2] / fw * 100, height: geometry[3] / fh * 100 }
+    const visible = x <= 100 && y <= 100 && x + (rect?.width ?? 0) >= 0 && y + (rect?.height ?? 0) >= 0
+    const left = Math.max(0, x)
+    const top = Math.max(0, y)
+    const style = { left: left + '%', top: top + '%' }
+    if (rect && mark.shape === 'rect') {
+      style.width = Math.min(rect.width + x - left, 100 - left) + '%'
+      style.height = Math.min(rect.height + y - top, 100 - top) + '%'
+    }
+    return [{ ...mark, number: index + 1, rect, line, visible, labelLeft: left > 55, style }]
+  })
 }
 
 export function organize(records, model) {

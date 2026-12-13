@@ -1,6 +1,6 @@
 # Image Objects
 
-The IO Standard 0.1 test site for [io.cynmark.app](https://io.cynmark.app). It uses Astro to build static pages from Facets deliveries. Collections, Albums, Atlas and Features share one photo viewer. The [Image Object index](https://io.cynmark.app/objects/) shows the active delivery and the placement result for each object.
+The IO Standard test site for [io.cynmark.app](https://io.cynmark.app). It uses Astro to build static pages from Facets deliveries. Collections, Albums, Atlas and Features share one photo viewer. The [Image Object index](https://io.cynmark.app/objects/) shows the active delivery and the placement result for each object.
 
 The initial site builds from `fixtures/caroni/`. It uses twelve example Image Objects across all eight 0.1 types. Caroni sample photographs are by Wilmark Johnatty and were previously published in Fotografia. The bundled JPEGs are resized copies with metadata removed. The sample copy and layouts are for this demonstration. The first accepted Facets delivery replaces the sample content in the rendered site.
 
@@ -52,7 +52,8 @@ The sample deployment is ready to review before Facets is connected. Live Facets
 
 ## Delivery and recovery
 
-- The site accepts `facets-export/1`, Web Content Standard 1.6 and IO Standard 0.1 through `incoming/<Publish ID>/`. It reads Collections and Stories from `series.json`, Photos from `photos.json`, Albums from `facets.json`, and published Feature articles from `features.json` and their packages. Photo placement, captions, basic Feature photo directives, Collection and Album links, and maps render from the delivered data.
+- The site accepts `facets-export/1`, Web Content Standard 1.6 and IO Standard 0.1 or 0.2 through `incoming/<Publish ID>/`. It reads Collections and Stories from `series.json`, Photos from `photos.json`, Albums from `facets.json`, and published Feature articles from `features.json` and their packages. Photo placement, captions, basic Feature photo directives, Collection and Album links, and maps render from the delivered data.
+- IO Standard 0.2 adds styling for Gallery Posters and on-image Full-width captions, plus arrows, ellipses, freehand lines, colours and photo labels for Annotated Details. Existing 0.1 deliveries can still be built and deployed.
 - The Features renderer covers plain editorial text and the common photo, gallery, Collection, Album and map embeds. The extended Feature Standard media and illustration treatments can be added as examples arrive.
 - If Cloudflare deploy fails after GitHub accepts a delivery, the previous Worker version remains live. Correct the deployment error, then run **Receive and deploy** again from `main`. The IO index shows which delivery is actually being served.
 - Use **Roll back** in GitHub Actions, or the Facets rollback control, with an earlier accepted Publish ID to restore that snapshot as a new delivery. Images need to remain present in R2.

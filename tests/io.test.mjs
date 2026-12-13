@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import test from 'node:test'
-import { framing, overlayFits, organize, paragraphs, plainText, types } from '../src/lib/io.mjs'
+import { annotationMarks, framing, overlayFits, organize, paragraphs, photoTextStyle, plainText, types } from '../src/lib/io.mjs'
 
 const fixture = file => JSON.parse(fs.readFileSync('fixtures/caroni/' + file + '.json','utf8'))
 const sample = fixture('manifest').imageObjects.objects
@@ -57,4 +57,31 @@ test('framing preserves a protected region and falls back when an overlay will n
   assert.equal(overlayFits([.05,.22,.91,.66],normal,'left'),false)
   assert.equal(plainText('A *marked* [word](https://example.test) here.'),'A marked word here.')
   assert.equal(paragraphs('First.\n\n\x60\x60\x60js\ncode\n\x60\x60\x60\n\nLast.').length,2)
+})
+
+test('0.2 photo text honours placement, tint and tone', () => {
+  const style = photoTextStyle({
+    overlay: { kind: 'gradient', from: 'top', strength: .6, colour: 'light' },
+    textPosition: 'bottom-right',
+  }, 'left')
+  assert.equal(style.position, 'bottom-right')
+  assert.equal(style.style['--io-overlay'], 'linear-gradient(to bottom, rgb(255 253 244 / 0.6), transparent 70%)')
+  assert.equal(style.style['--io-text'], 'var(--dark)')
+  assert.equal(photoTextStyle({ overlay: { kind: 'none' }, textTone: 'light' }, 'left').style['--io-overlay'], 'none')
+  assert.equal(photoTextStyle({ textPosition: 'auto' }, undefined), null)
+})
+
+test('0.2 marks keep authored numbering and notes when cropped', () => {
+  const marks = annotationMarks([
+    { shape: 'point', at: [.1, .5], label: 'Out of the frame' },
+    { shape: 'arrow', from: [.25, .25], to: [.75, .75], labelOnPhoto: true },
+    { shape: 'circle', box: [.25, .25, .25, .25] },
+    { shape: 'line', points: [[.25, .25], [.5, .5], [.75, .25]] },
+  ], [.25, .25, .5, .5])
+  assert.deepEqual(marks.map(mark => mark.number), [1, 2, 3, 4])
+  assert.equal(marks[0].visible, false)
+  assert.equal(marks[0].label, 'Out of the frame')
+  assert.deepEqual(marks[1].line, [[0, 0], [100, 100]])
+  assert.deepEqual(marks[2].rect, { x: 0, y: 0, width: 50, height: 50 })
+  assert.deepEqual(marks[3].line, [[0, 0], [50, 50], [100, 0]])
 })

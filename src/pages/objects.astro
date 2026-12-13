@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro'
 import { diagnostics, ioVersion, publishId, usingSample } from '../lib/content.mjs'
-import { types } from '../lib/io.mjs'
+import { ioStandards, types } from '../lib/io.mjs'
 ---
 <Base title="Image Object index">
   <header class="page-heading">
@@ -15,5 +15,5 @@ import { types } from '../lib/io.mjs'
       <td>{types[io.type] || io.type}</td><td>{io.revision}</td><td>{io.placement?.slot}</td>
       <td><strong class:list={['status', status.toLowerCase()]}>{status}</strong>{detail && <span class="report-detail">{detail}</span>}</td>
     </tr>)}</tbody>
-  </table></div> : <p class="empty">{ioVersion && ioVersion !== '0.1' ? 'This site does not support IO Standard ' + ioVersion + ' yet.' : 'This delivery contains no Image Objects.'}</p>}
+  </table></div> : <p class="empty">{ioVersion && !ioStandards.includes(ioVersion) ? 'This site does not support IO Standard ' + ioVersion + ' yet.' : 'This delivery contains no Image Objects.'}</p>}
 </Base>

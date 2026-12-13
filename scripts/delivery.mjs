@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ioStandards } from '../src/lib/io.mjs'
 
 export const json = file => JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/, ''))
 const idPattern = /^P-\d{4,}$/
@@ -36,7 +37,9 @@ export function validate(dir, id, ledger) {
   if ((manifest.previousPublishId || null) !== (ledger?.latest || null)) throw new Error('The delivery was prepared against a different publish. Send a new delivery from Facets.')
   if (ledger?.history?.some(entry => entry.id === id) || Number(id.slice(2)) <= Number(ledger?.latest?.slice(2) || 0)) throw new Error('This Publish ID is already used or older than the active delivery.')
   const section = manifest.imageObjects
-  if (section?.standard !== '0.1' || !Array.isArray(section.objects)) throw new Error('Enable Send Image Objects for the io destination and send an IO Standard 0.1 delivery.')
+  if (!ioStandards.includes(section?.standard) || !Array.isArray(section.objects)) {
+    throw new Error('Enable Send Image Objects for the io destination and send IO Standard ' + ioStandards.join(' or ') + '.')
+  }
   const ids = new Set()
   for (const object of section.objects) {
     if (!object || typeof object.id !== 'string' || !/^IO-[A-Za-z0-9-]+$/.test(object.id) || ids.has(object.id) ||
