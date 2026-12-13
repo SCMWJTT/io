@@ -1,0 +1,72 @@
+---
+import Picture from './Picture.astro'
+import StoryBar from './StoryBar.astro'
+import { photos, position, captionFor, imageSrc, photoHref, storyBarFor } from '../lib/content.mjs'
+const { group, bar: atlasBar, barId } = Astro.props
+const entry = item => {
+  const photo = photos.get(item.photoId)
+  const copy = captionFor(photo, item, group.context)
+  return { item, photo, copy, label: copy.title || copy.alt || photo.id, pt: position(photo) }
+}
+const cover = entry(group.items[0])
+const groups = group.subgroups.map(({ representative, members }) => ({
+  rep: entry(representative), members: members.map(entry),
+}))
+const hasMap = Boolean(cover.pt || groups.some(({ rep }) => rep.pt))
+const bar = atlasBar ?? storyBarFor(group.storyBarId)
+---
+<div class:list={['map-group-layout', { 'with-story-bar':bar }]}>
+  <section class="rich-map" data-rich-map="group"
+    data-map-initial={cover.pt ? 'cover' : 'groups'} data-map-center={group.center?.join(',')} aria-label={cover.label}>
+    {hasMap && <div class="rich-map-visual" data-rich-visual hidden>
+      <div class="map-heading">
+        <h2>{cover.label}</h2>
+        <button type="button" data-map-back hidden>Back</button>
+      </div>
+      <div class="map-canvas" data-rich-canvas aria-label={cover.label + ' map'}></div>
+      <p class="map-level-status" data-map-status aria-live="polite"></p>
+    </div>}
+    <div class="map-hierarchy">
+      <div class="map-cover" data-view-group>
+        <h2>{cover.label}</h2>
+        {cover.item.description && <p>{cover.item.description}</p>}
+        <a class="map-photo-link" href={photoHref(cover.photo.id)} data-view-photo data-src={imageSrc(cover.photo,1600)}
+          data-alt={cover.copy.alt} data-caption={cover.item.description || cover.label}>
+          <Picture photo={cover.photo} item={cover.item} context={group.context} aspect={1.5} />
+          <span>Open cover photograph ↗</span>
+        </a>
+        {cover.pt && <button class="map-group-next" type="button" data-map-control hidden
+          data-rich-point="cover" data-rich-next="groups" data-map-label={cover.label}
+          data-lat={cover.pt[0]} data-lon={cover.pt[1]} data-map-thumb={imageSrc(cover.photo,400)}
+          >Show groups on the map</button>}
+      </div>
+      {groups.length > 0 && <ol class="map-representatives">
+        {groups.map(({ rep, members }, index) => <li>
+          <details>
+            <summary data-rich-point={rep.pt ? 'groups' : undefined} data-rich-next={'members-' + index}
+              data-map-label={rep.label} data-lat={rep.pt?.[0]} data-lon={rep.pt?.[1]} data-map-thumb={imageSrc(rep.photo,400)}>
+              <Picture photo={rep.photo} item={rep.item} context={group.context} aspect={1} decorative />
+              <span>{rep.label}</span>
+            </summary>
+            {rep.item.description && <p>{rep.item.description}</p>}
+            <a class="map-photo-link" href={photoHref(rep.photo.id)} data-view-photo data-src={imageSrc(rep.photo,1600)}
+              data-alt={rep.copy.alt} data-caption={rep.item.description || rep.label}>Open representative photograph ↗</a>
+            {members.length > 0 && <ol data-view-group class="map-members">
+              {members.map(member => <li>
+                <a href={photoHref(member.photo.id)} data-view-photo data-src={imageSrc(member.photo,1600)}
+                  data-alt={member.copy.alt} data-caption={member.copy.caption || member.label}
+                  data-rich-point={member.pt ? 'members-' + index : undefined} data-map-label={member.label}
+                  data-lat={member.pt?.[0]} data-lon={member.pt?.[1]} data-map-thumb={imageSrc(member.photo,400)}>
+                  <Picture photo={member.photo} item={member.item} context={group.context} aspect={1} decorative />
+                  <span>{member.label}</span>
+                </a>
+                {member.copy.caption && <p>{member.copy.caption}</p>}
+              </li>)}
+            </ol>}
+          </details>
+        </li>)}
+      </ol>}
+    </div>
+  </section>
+  {bar && <div id={barId}><StoryBar {bar} /></div>}
+</div>

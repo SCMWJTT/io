@@ -1,10 +1,41 @@
 ---
 import Base from '../layouts/Base.astro'
 import Map from '../components/Map.astro'
-import { photos, position } from '../lib/content.mjs'
+import Picture from '../components/Picture.astro'
+import MapGroup from '../components/MapGroup.astro'
+import StoryBar from '../components/StoryBar.astro'
+import { atlasStories, coverOf, photos, position, titleOf } from '../lib/content.mjs'
 const items = [...photos.values()].filter(position).map(p => ({ photoId:p.id }))
 ---
 <Base title="Atlas">
   <header class="page-heading"><h1>Atlas</h1><p>Open a photograph from its published location.</p></header>
+  {atlasStories.length > 0 && <section class="atlas-stories" data-rich-map="atlas" data-map-initial="stories">
+    <h2>Stories on the Atlas</h2>
+    <div class="rich-map-visual" data-rich-visual hidden>
+      <div class="map-canvas" data-rich-canvas aria-label="Story locations"></div>
+    </div>
+    <ul class="atlas-story-list">
+      {atlasStories.map(({ story, href, icon, bar, group }) => {
+        const item = icon?.items[0] ?? group?.items[0] ?? bar?.items[0]
+        const photo = item ? photos.get(item.photoId) : coverOf(story)
+        const pt = position(story)
+        const marker = {
+          'data-rich-point': pt ? 'stories' : undefined, 'data-lat': pt?.[0], 'data-lon': pt?.[1],
+          'data-map-label': titleOf(story), 'data-map-square': icon ? '' : undefined,
+        }
+        const tile = <><Picture {photo} {item} context={story} aspect={1} decorative />
+          <span>{titleOf(story)}{icon?.showCount && <small>{new Set((story.members ?? []).filter(id => photos.has(id))).size} photographs</small>}</span></>
+        return <li>
+          {group ? <details name="atlas-story" id={icon?.id}>
+            <summary {...marker}>{tile}</summary>
+            <MapGroup {group} {bar} barId={bar?.id} />
+          </details> : <>
+            <a id={icon?.id} class="atlas-story-tile" href={href} {...marker}>{tile}</a>
+            {bar && <details id={bar.id}><summary>Story details</summary><StoryBar {bar} /></details>}
+          </>}
+        </li>
+      })}
+    </ul>
+  </section>}
   {items.length ? <Map {items} expanded title="Photograph locations" /> : <p class="empty">This delivery has no positioned photographs.</p>}
 </Base>

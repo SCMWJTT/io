@@ -1,0 +1,27 @@
+---
+import Picture from './Picture.astro'
+import { captionFor, imageSrc, photos, photoHref } from '../lib/content.mjs'
+const { io } = Astro.props
+const slider = io.view === 'slider'
+const text = io.text ?? {}
+const entries = io.items.map(item => {
+  const photo = photos.get(item.photoId)
+  return { item, photo, copy: captionFor(photo, item, io.context) }
+})
+---
+{text.headline && <h2>{text.headline}</h2>}
+<figure class:list={['comparison', { 'comparison-slider':slider }]} data-view-group>
+  <div class="comparison-photos">
+    {entries.map(({ item, photo, copy }) => <div class="comparison-photo">
+      <a href={photoHref(photo.id)} data-view-photo data-src={imageSrc(photo,1600)}
+        data-alt={copy.alt} data-caption={[item.title, item.caption].filter(Boolean).join(' · ')}
+        aria-label={'Open ' + item.title}>
+        <span class="comparison-frame"><Picture {photo} {item} context={io.context} aspect={1.5} /></span>
+        <strong>{item.title}</strong>
+      </a>
+      {item.caption && <p class="comparison-note">{item.caption}</p>}
+    </div>)}
+  </div>
+  {slider && <input type="range" min="0" max="100" value="50" aria-label="Reveal the first or second photograph" data-compare-range hidden />}
+  {text.caption && <figcaption>{text.caption}</figcaption>}
+</figure>

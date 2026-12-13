@@ -52,8 +52,9 @@ The sample deployment is ready to review before Facets is connected. Live Facets
 
 ## Delivery and recovery
 
-- The site accepts `facets-export/1`, Web Content Standard 1.6 and IO Standard 0.1 or 0.2 through `incoming/<Publish ID>/`. It reads Collections and Stories from `series.json`, Photos from `photos.json`, Albums from `facets.json`, and published Feature articles from `features.json` and their packages. Photo placement, captions, basic Feature photo directives, Collection and Album links, and maps render from the delivered data.
+- The site accepts `facets-export/1`, Web Content Standard 1.6 and IO Standard 0.1 through 0.4 via `incoming/<Publish ID>/`. It reads Collections and Stories from `series.json`, Photos from `photos.json`, Albums from `facets.json`, and published Feature articles from `features.json` and their packages. Photo placement, captions, basic Feature photo directives, Collection and Album links, and maps render from the delivered data.
 - IO Standard 0.2 adds styling for Gallery Posters and on-image Full-width captions, plus arrows, ellipses, freehand lines, colours and photo labels for Annotated Details. Existing 0.1 deliveries can still be built and deployed.
+- IO Standard 0.3 adds authored text boxes and translucent panels. IO Standard 0.4 adds Map Groups, Story Icons, Story Bars and Comparison Pairs, plus links from Map Insets and Atlas Stories to Map Groups.
 - The Features renderer covers plain editorial text and the common photo, gallery, Collection, Album and map embeds. The extended Feature Standard media and illustration treatments can be added as examples arrive.
 - If Cloudflare deploy fails after GitHub accepts a delivery, the previous Worker version remains live. Correct the deployment error, then run **Receive and deploy** again from `main`. The IO index shows which delivery is actually being served.
 - Use **Roll back** in GitHub Actions, or the Facets rollback control, with an earlier accepted Publish ID to restore that snapshot as a new delivery. Images need to remain present in R2.

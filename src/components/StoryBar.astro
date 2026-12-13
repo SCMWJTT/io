@@ -1,0 +1,20 @@
+---
+import Picture from './Picture.astro'
+import Gallery from './Gallery.astro'
+import { mapGroupFor, photos, titleOf } from '../lib/content.mjs'
+const { bar } = Astro.props
+const [lead] = bar.items
+const group = mapGroupFor(bar.mapGroupId)
+const thumbs = group ? [...group.items, ...group.subgroups.flatMap(g => [g.representative, ...g.members])]
+  : [...new Set(bar.thumbnailPhotoIds ?? [])].map(photoId => ({ photoId }))
+const text = bar.text ?? {}
+---
+<aside class="story-bar-panel" aria-label={text.headline || 'Story'}>
+  <Picture photo={photos.get(lead.photoId)} item={lead} context={bar.context} aspect={1.5} />
+  <div class="story-bar-copy">
+    <h2>{text.headline || titleOf(bar.context)}</h2>
+    {text.summary && <p>{text.summary}</p>}
+    {thumbs.length > 0 && <Gallery items={thumbs} context={bar.context} />}
+    {bar.destinationHref && <a class="story-bar-link" href={bar.destinationHref}>Read the Story <span aria-hidden="true">↗</span></a>}
+  </div>
+</aside>

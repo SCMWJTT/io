@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import test from 'node:test'
-import { annotationMarks, framing, overlayFits, organize, paragraphs, photoTextStyle, plainText, types } from '../src/lib/io.mjs'
+import { annotationMarks, framing, overlayFits, organize, paragraphs, photoTextBox, photoTextStyle, plainText, types } from '../src/lib/io.mjs'
 
 const fixture = file => JSON.parse(fs.readFileSync('fixtures/caroni/' + file + '.json','utf8'))
 const sample = fixture('manifest').imageObjects.objects
@@ -22,7 +22,9 @@ const model = {
 test('all eight types render, body anchors match, and an orphan moves after the body', () => {
   const { notes, plans } = organize(sample,model)
   assert.equal(notes.length,12)
-  assert.deepEqual(new Set(sample.map(io=>io.type)),new Set(Object.keys(types)))
+  const originalTypes = ['full-width', 'gallery-poster', 'inset-image', 'gallery-grid', 'story-card', 'photo-sequence', 'annotated-detail', 'map-inset']
+  assert.deepEqual(new Set(sample.map(io => io.type)), new Set(originalTypes))
+  assert.ok(originalTypes.every(type => Object.hasOwn(types, type)))
   assert.equal(notes.filter(n=>n.status==='Shown').length,11)
   assert.equal(plans.get('/p2/').body.get('0:after')[0].type,'inset-image')
   assert.equal(plans.get('/p3/').end[0].id,'IO-SAMPLE-DUSK-INSET')
@@ -84,4 +86,46 @@ test('0.2 marks keep authored numbering and notes when cropped', () => {
   assert.deepEqual(marks[1].line, [[0, 0], [100, 100]])
   assert.deepEqual(marks[2].rect, { x: 0, y: 0, width: 50, height: 50 })
   assert.deepEqual(marks[3].line, [[0, 0], [50, 50], [100, 0]])
+})
+
+test('an authored photo text box controls the overlay independently of textPosition', () => {
+  const io = {
+    type: 'gallery-poster', layout: 'overlay', textPosition: 'left',
+    overlay: { strength: .7 },
+    textBox: { box: [.6, 0, .4, 1], align: 'right', panel: { colour: 'dark', opacity: .55 } },
+  }
+  const result = photoTextBox(io)
+  assert.equal(result.align, 'right')
+  assert.equal(result.style['--box-x'], '60%')
+  assert.equal(result.style['--box-panel'], 'rgb(19 30 24 / 0.55)')
+  assert.match(result.style['--io-overlay'], /^linear-gradient\(to left,/)
+  assert.equal(photoTextBox({ ...io, layout: 'below' }), null)
+})
+
+test('Atlas selects one icon and bar per Story and linked maps retain unpositioned photos', () => {
+  const owner = { kind: 'story', collectionId: c.id, storyId: 'p1' }
+  const create = (type, id, slot, rest = {}) => ({
+    type, id, owner, destination: owner, items: [{ photoId: 'CABS-00001' }], placement: { slot }, ...rest,
+  })
+  const entries = [
+    create('story-icon', 'IO-B', 'atlas'),
+    create('story-icon', 'IO-A', 'atlas'),
+    create('story-bar', 'IO-BAR', 'atlas'),
+    create('map-group', 'IO-MAP', 'end', { atlas: true, subgroups: [
+      { representative: { photoId: 'missing' }, members: [{ photoId: 'CABS-00016' }] },
+      { representative: { photoId: 'CABS-00006' }, members: [{ photoId: 'CABS-00001' }, { photoId: 'CABS-00016' }] },
+    ] }),
+    create('map-inset', 'IO-INSET', 'end', { mapGroupId: 'IO-MAP', items: [] }),
+    create('comparison-pair', 'IO-PAIR', 'end', { items: [{ photoId: 'CABS-00006' }, { photoId: 'CABS-00016' }] }),
+    create('comparison-pair', 'IO-BROKEN-PAIR', 'end'),
+  ]
+  const result = organize(entries, { ...model, position: () => null })
+  assert.equal(result.atlas.get('/p1/').icon.id, 'IO-A')
+  assert.equal(result.atlas.get('/p1/').bar.id, 'IO-BAR')
+  assert.equal(result.atlas.get('/p1/').group.id, 'IO-MAP')
+  assert.deepEqual(result.mapGroups.get('IO-MAP').subgroups, [
+    { representative: { photoId: 'CABS-00006' }, members: [{ photoId: 'CABS-00016' }] },
+  ])
+  assert.deepEqual(result.plans.get('/p1/').end.map(io => io.id), ['IO-INSET', 'IO-MAP', 'IO-PAIR'])
+  assert.deepEqual(result.notes.filter(note => note.status === 'Skipped').map(note => note.io.id), ['IO-B', 'IO-BROKEN-PAIR'])
 })

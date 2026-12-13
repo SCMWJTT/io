@@ -1,3 +1,6 @@
+import { createMap } from './map.js'
+import './rich-map.js'
+
 const dialog = document.querySelector('#photo-viewer')
 const viewerImage = dialog.querySelector('[data-view-img]')
 const viewerCaption = dialog.querySelector('[data-view-caption]')
@@ -41,23 +44,24 @@ dialog.addEventListener('keydown', event => {
   if (event.key === 'ArrowRight') next.click()
 })
 
+for (const range of document.querySelectorAll('[data-compare-range]')) {
+  const comparison = range.closest('.comparison')
+  range.addEventListener('input', () => comparison.style.setProperty('--compare-split', range.value + '%'))
+  comparison.classList.add('slider-ready')
+  range.hidden = false
+}
+
 const panels = [...document.querySelectorAll('[data-map-panel]')]
 const cache = new WeakMap()
-let leaflet
 async function initializeMap(panel) {
   if (cache.has(panel)) return
   cache.set(panel, true)
   const canvas = panel.querySelector('[data-map-canvas]')
   try {
-    const L = await (leaflet ??= import('leaflet').then(module => module.default))
     const links = [...panel.querySelectorAll('[data-lat][data-lon]')]
     if (!links.length) return
     canvas.hidden = false
-    const map = L.map(canvas, { scrollWheelZoom: false })
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
-    }).addTo(map)
+    const { L, map } = await createMap(canvas)
     const bounds = []
     const groups = new Map()
     for (const link of links) {

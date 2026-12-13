@@ -1,9 +1,10 @@
-export const ioStandards = ['0.1', '0.2', '0.3']
+export const ioStandards = ['0.1', '0.2', '0.3', '0.4']
 
 export const types = {
   'full-width': 'Full-width', 'gallery-poster': 'Gallery Poster', 'inset-image': 'Inset Image',
   'gallery-grid': 'Gallery Grid', 'story-card': 'Story Card', 'photo-sequence': 'Photo Sequence',
   'annotated-detail': 'Annotated Detail', 'map-inset': 'Map Inset',
+  'map-group': 'Map Group', 'story-icon': 'Story Icon', 'story-bar': 'Story Bar', 'comparison-pair': 'Comparison Pair',
 }
 
 export function plainText(md) {
@@ -87,6 +88,36 @@ export function photoTextStyle(io, autoPosition) {
   }
 }
 
+export function photoTextBox(io) {
+  if (!((io.type === 'gallery-poster' && (!io.layout || io.layout === 'overlay')) ||
+        (io.type === 'full-width' && io.captionOn === 'image'))) return null
+  const t = io.textBox
+  const bounds = box(t?.box)
+  if (!bounds) return null
+  const [x, y, w, h] = bounds
+  const offsetX = x + w / 2 - .5
+  const offsetY = y + h / 2 - .5
+  const side = Math.abs(offsetX) > Math.abs(offsetY) ? (offsetX < 0 ? 'left' : 'right') : (offsetY < 0 ? 'top' : 'bottom')
+  const overlay = io.overlay ?? (io.fade === 'bottom' ? { from: 'bottom' } : undefined)
+  const style = photoTextStyle({ overlay, textTone: io.textTone }, side).style
+  const panel = t.panel ?? {}
+  const opacity = Number.isFinite(panel.opacity) ? Math.min(1, Math.max(0, panel.opacity)) : .6
+  const panelColour = { dark: '19 30 24', light: '255 253 244' }
+  const tint = Object.hasOwn(panelColour, panel.colour) ? 'rgb(' + panelColour[panel.colour] + ' / ' + opacity + ')' : 'transparent'
+  return {
+    align: ['right', 'center'].includes(t.align) ? t.align : 'left',
+    size: ['s', 'l'].includes(t.size) ? t.size : 'm',
+    shorten: t.deck === 'shorten',
+    style: {
+      ...style,
+      '--box-x': x * 100 + '%', '--box-y': y * 100 + '%',
+      '--box-w': w * 100 + '%', '--box-h': h * 100 + '%',
+      '--box-panel': tint, '--box-radius': panel.corners === 'rounded' ? '1rem' : '0',
+      '--box-mobile-ground': style['--io-text'] === 'var(--dark)' ? 'var(--light)' : 'var(--dark)',
+    },
+  }
+}
+
 const isPoint = value => Array.isArray(value) && value.length === 2 &&
   value.every(coordinate => Number.isFinite(coordinate) && coordinate >= 0 && coordinate <= 1)
 
@@ -115,10 +146,45 @@ export function annotationMarks(marks, [fx, fy, fw, fh]) {
   })
 }
 
+function mapGroupsFor(records, model) {
+  const map = new Map()
+  for (const io of records) {
+    const cover = io.items?.[0]
+    if (io.type !== 'map-group' || !model.photos.has(cover?.photoId)) continue
+    const story = model.owner(io.destination?.kind === 'story' ? io.destination : io.owner)
+    if (!story || !['lead', 'body', 'end'].includes(io.placement?.slot)) continue
+    const seen = new Set([cover.photoId])
+    const take = item => {
+      if (!model.photos.has(item?.photoId) || seen.has(item.photoId)) return false
+      seen.add(item.photoId)
+      return true
+    }
+    const subgroups = (Array.isArray(io.subgroups) ? io.subgroups : []).flatMap(group =>
+      take(group?.representative) ? [{ representative: group.representative, members: (Array.isArray(group.members) ? group.members : []).filter(take) }] : [])
+    const photoAnchor = io.anchor?.kind === 'photo' ? model.position(model.photos.get(io.anchor.photoId)) : null
+    map.set(io.id, { ...io, items: [cover], subgroups, destinationHref: story.href,
+      context: story.record, center: photoAnchor ?? model.position(story.record) })
+  }
+  return map
+}
+
 export function organize(records, model) {
   const plans = new Map()
   const notes = new Map()
-  for (const io of [...records].sort(compareIO)) {
+  const atlas = new Map()
+  const bars = new Map()
+  const sorted = [...records].sort(compareIO)
+  const mapGroups = mapGroupsFor(sorted, model)
+  const atlasTypes = { 'story-icon': 'icon', 'story-bar': 'bar', 'map-group': 'group' }
+  function addToAtlas(destination, entry) {
+    if (!atlas.has(destination)) atlas.set(destination, {})
+    const story = atlas.get(destination)
+    const key = atlasTypes[entry.type]
+    if (story[key]) return false
+    story[key] = entry
+    return true
+  }
+  for (const io of sorted) {
     const owner = model.owner(io.owner)
     const slot = io.placement?.slot
     const report = { io, href: owner?.href, status: 'Shown', detail: '' }
@@ -126,7 +192,11 @@ export function organize(records, model) {
       notes.set(io, { ...report, status: 'Skipped', detail: 'Unknown IO type or missing ID' })
       continue
     }
-    if (!owner || !['lead', 'body', 'end'].includes(slot)) {
+    const atlasOnly = slot === 'atlas' && ['story-icon', 'story-bar'].includes(io.type)
+    const slots = {
+      'story-icon': ['atlas'], 'story-bar': ['atlas', 'end'], 'comparison-pair': ['body', 'end'],
+    }
+    if (!owner || !(slots[io.type] ?? ['lead', 'body', 'end']).includes(slot)) {
       notes.set(io, { ...report, status: 'Skipped', detail: 'Unknown owner or placement' })
       continue
     }
@@ -136,19 +206,29 @@ export function organize(records, model) {
       const source = model.owner(io.source)
       items = (source?.members ?? []).filter(id => model.photos.has(id)).map(photoId => ({ photoId }))
     }
-    if (io.type === 'map-inset') {
+    const linkedMap = io.type === 'map-inset' && mapGroups.has(io.mapGroupId)
+    if (io.type === 'map-inset' && !linkedMap) {
       if (!io.items?.length) items = (owner.members ?? []).map(photoId => ({ photoId }))
       items = items.filter(item => model.position(model.photos.get(item.photoId)))
     }
-    const min = io.type === 'photo-sequence' ? 2 : 1
-    if (items.length < min) {
+    const min = ['photo-sequence', 'comparison-pair'].includes(io.type) ? 2 : linkedMap ? 0 : 1
+    const badPair = io.type === 'comparison-pair' && (items.length !== 2 || items[0]?.photoId === items[1]?.photoId)
+    const group = mapGroups.get(io.id)
+    if (items.length < min || badPair || (io.type === 'map-group' && !group)) {
       notes.set(io, { ...report, status: 'Skipped', detail: io.type === 'map-inset' ? 'No positioned photos' : 'Too few delivered photos' })
       continue
     }
     if (!plans.has(owner.href)) plans.set(owner.href, { lead: [], body: new Map(), end: [] })
     const plan = plans.get(owner.href)
     const destination = model.owner(io.destination)
-    const entry = { ...io, items, destinationHref: destination?.href, context: owner.record }
+    const entry = group ?? { ...io, items, destinationHref: destination?.href, context: owner.record }
+    if (atlasOnly) {
+      const placed = io.destination?.kind === 'story' && destination && addToAtlas(destination.href, entry)
+      if (placed && io.type === 'story-bar') bars.set(io.id, entry)
+      notes.set(io, placed ? { ...report, href: '/atlas/', detail: 'Atlas' }
+        : { ...report, status: 'Skipped', detail: destination ? 'Another object already represents this Story' : 'No delivered Story destination' })
+      continue
+    }
     const warnings = []
     if (missing > 0) warnings.push(missing + ' missing photo references')
     if (!destination && ['gallery-poster', 'story-card'].includes(io.type)) warnings.push('No delivered destination')
@@ -170,8 +250,10 @@ export function organize(records, model) {
         plan.body.get(key).push(entry)
       }
     } else plan[slot].push(entry)
+    if (entry.type === 'map-group' && entry.atlas === true) addToAtlas(entry.destinationHref, entry)
+    if (entry.type === 'story-bar') bars.set(entry.id, entry)
     notes.set(io, { ...report, detail: warnings.join(' · ') })
   }
   for (const plan of plans.values()) plan.end.sort(compareIO)
-  return { plans, notes: [...notes.values()] }
+  return { plans, atlas, bars, mapGroups, notes: [...notes.values()] }
 }

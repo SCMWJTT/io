@@ -79,8 +79,14 @@ export const position = p => {
 }
 const raw = manifest.imageObjects
 export const ioVersion = raw?.standard
-const { plans, notes } = organize(ioStandards.includes(ioVersion) && Array.isArray(raw.objects) ? raw.objects : [], { owner, photos, position })
+const { plans, notes, atlas, bars, mapGroups } = organize(ioStandards.includes(ioVersion) && Array.isArray(raw.objects) ? raw.objects : [], { owner, photos, position })
 export const diagnostics = notes
+export const mapGroupFor = id => mapGroups.get(id)
+export const storyBarFor = id => bars.get(id)
+export const atlasStories = stories.flatMap(({ s, href }) => {
+  const entry = atlas.get(href)
+  return entry ? [{ story: s, href, ...entry }] : []
+})
 export const planFor = path => plans.get(path) ?? { lead: [], body: new Map(), end: [] }
 
 const esc = s => s.replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c])
