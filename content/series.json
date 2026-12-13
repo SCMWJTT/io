@@ -30,7 +30,6 @@
       "BIRC-00005",
       "BIRC-00006",
       "BIRC-00007",
-      "BIRC-00008",
       "BIRC-00009",
       "BIRC-00010",
       "BIRC-00011",
@@ -244,12 +243,12 @@
         "secondary": [],
         "keywords": [],
         "published": true,
-        "cover": "BIRC-00022",
+        "cover": "BIRC-00027",
         "key": [],
         "no": 4,
         "label": "Humming Birds",
         "notes": "",
-        "representative": "BIRC-00022",
+        "representative": "BIRC-00027",
         "members": [
           "BIRC-00001",
           "BIRC-00002",
@@ -258,7 +257,6 @@
           "BIRC-00005",
           "BIRC-00006",
           "BIRC-00007",
-          "BIRC-00008",
           "BIRC-00009",
           "BIRC-00010",
           "BIRC-00011",
@@ -287,10 +285,10 @@
           "BIRC-00034",
           "BIRC-00035"
         ],
-        "count": 35,
+        "count": 34,
         "position": {
-          "lat": 10.717452,
-          "lon": -61.29819
+          "lat": 10.717491,
+          "lon": -61.298433
         },
         "dates": {
           "from": "2012-10-21",

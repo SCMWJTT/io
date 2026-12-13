@@ -1185,7 +1185,7 @@
         "parts": [
           "p6"
         ],
-        "order": 50
+        "order": 49
       }
     ],
     "features": [],
@@ -1248,7 +1248,7 @@
         "parts": [
           "p6"
         ],
-        "order": 51
+        "order": 50
       }
     ],
     "features": [],
@@ -1311,7 +1311,7 @@
         "parts": [
           "p6"
         ],
-        "order": 52
+        "order": 51
       }
     ],
     "features": [],
@@ -1374,7 +1374,7 @@
         "parts": [
           "p6"
         ],
-        "order": 53
+        "order": 52
       }
     ],
     "features": [],
@@ -1437,7 +1437,7 @@
         "parts": [
           "p6"
         ],
-        "order": 54
+        "order": 53
       }
     ],
     "features": [],
@@ -1500,7 +1500,7 @@
         "parts": [
           "p6"
         ],
-        "order": 55
+        "order": 54
       }
     ],
     "features": [],
@@ -1563,7 +1563,7 @@
         "parts": [
           "p6"
         ],
-        "order": 56
+        "order": 55
       }
     ],
     "features": [],
@@ -1626,7 +1626,7 @@
         "parts": [
           "p6"
         ],
-        "order": 57
+        "order": 56
       }
     ],
     "features": [],
@@ -1689,7 +1689,7 @@
         "parts": [
           "p6"
         ],
-        "order": 58
+        "order": 57
       }
     ],
     "features": [],
@@ -1752,7 +1752,7 @@
         "parts": [
           "p6"
         ],
-        "order": 59
+        "order": 58
       }
     ],
     "features": [],
@@ -1815,7 +1815,7 @@
         "parts": [
           "p6"
         ],
-        "order": 60
+        "order": 59
       }
     ],
     "features": [],
@@ -1878,7 +1878,7 @@
         "parts": [
           "p6"
         ],
-        "order": 66
+        "order": 65
       }
     ],
     "features": [],
@@ -1940,7 +1940,7 @@
         "parts": [
           "p6"
         ],
-        "order": 67
+        "order": 66
       }
     ],
     "features": [],
@@ -2354,64 +2354,6 @@
     "imageHash": "sha256:c0e575525cbe68b0314ec9853a82c6afb93c10b18c843031bcd3afc2cca6aa57"
   },
   {
-    "id": "BIRC-00008",
-    "name": "2012-10-21-birds-BIRC-00008",
-    "previousNames": [],
-    "title": "",
-    "caption": "",
-    "note": "",
-    "alt": "",
-    "rating": 0,
-    "captured": "2012-10-21T12:02:17",
-    "year": 2012,
-    "width": 2000,
-    "height": 1333,
-    "aspect": 1.5004,
-    "camera": {
-      "body": "Canon EOS 5D Mark III",
-      "lens": "EF100mm f/2.8L Macro IS USM",
-      "focal": 100,
-      "aperture": 2.8,
-      "shutter": "1/100",
-      "iso": 125
-    },
-    "rights": {
-      "creator": "Wilmark Johnatty (wjohnatty@gmail.com)",
-      "copyright": "",
-      "licence": "All rights reserved",
-      "credit": ""
-    },
-    "position": {
-      "lat": 10.717467,
-      "lon": -61.298167,
-      "precision": "site",
-      "elevation": 376.2
-    },
-    "shoot": "BIRC",
-    "facets": {
-      "subject": [],
-      "activity": [],
-      "event": [],
-      "people": [],
-      "theme": [],
-      "place": []
-    },
-    "location": null,
-    "series": [
-      {
-        "id": "SER-000009",
-        "part": 4,
-        "parts": [
-          "p4"
-        ],
-        "order": 15
-      }
-    ],
-    "features": [],
-    "sortKey": "2012-10-21T12:02:17|BIRC-00008",
-    "imageHash": "sha256:ca9fcd6aa6aaa8026684b712196613e80b8d69a6ad30db858cd1c0681fd60a0c"
-  },
-  {
     "id": "BIRC-00009",
     "name": "2012-10-21-birds-BIRC-00009",
     "previousNames": [],
@@ -2462,7 +2404,7 @@
         "parts": [
           "p4"
         ],
-        "order": 16
+        "order": 15
       }
     ],
     "features": [],
@@ -2520,7 +2462,7 @@
         "parts": [
           "p4"
         ],
-        "order": 17
+        "order": 16
       }
     ],
     "features": [],
@@ -2578,7 +2520,7 @@
         "parts": [
           "p4"
         ],
-        "order": 18
+        "order": 17
       }
     ],
     "features": [],
@@ -2636,7 +2578,7 @@
         "parts": [
           "p4"
         ],
-        "order": 19
+        "order": 18
       }
     ],
     "features": [],
@@ -2694,7 +2636,7 @@
         "parts": [
           "p4"
         ],
-        "order": 20
+        "order": 19
       }
     ],
     "features": [],
@@ -2752,7 +2694,7 @@
         "parts": [
           "p4"
         ],
-        "order": 21
+        "order": 20
       }
     ],
     "features": [],
@@ -2810,7 +2752,7 @@
         "parts": [
           "p4"
         ],
-        "order": 22
+        "order": 21
       }
     ],
     "features": [],
@@ -2868,7 +2810,7 @@
         "parts": [
           "p4"
         ],
-        "order": 23
+        "order": 22
       }
     ],
     "features": [],
@@ -2926,7 +2868,7 @@
         "parts": [
           "p4"
         ],
-        "order": 24
+        "order": 23
       }
     ],
     "features": [],
@@ -2984,7 +2926,7 @@
         "parts": [
           "p4"
         ],
-        "order": 25
+        "order": 24
       }
     ],
     "features": [],
@@ -3042,7 +2984,7 @@
         "parts": [
           "p4"
         ],
-        "order": 26
+        "order": 25
       }
     ],
     "features": [],
@@ -3100,7 +3042,7 @@
         "parts": [
           "p4"
         ],
-        "order": 27
+        "order": 26
       }
     ],
     "features": [],
@@ -3158,7 +3100,7 @@
         "parts": [
           "p4"
         ],
-        "order": 28
+        "order": 27
       }
     ],
     "features": [],
@@ -3216,7 +3158,7 @@
         "parts": [
           "p4"
         ],
-        "order": 29
+        "order": 28
       }
     ],
     "features": [],
@@ -3274,7 +3216,7 @@
         "parts": [
           "p4"
         ],
-        "order": 30
+        "order": 29
       }
     ],
     "features": [],
@@ -3332,7 +3274,7 @@
         "parts": [
           "p4"
         ],
-        "order": 31
+        "order": 30
       }
     ],
     "features": [],
@@ -3390,7 +3332,7 @@
         "parts": [
           "p4"
         ],
-        "order": 32
+        "order": 31
       }
     ],
     "features": [],
@@ -3448,7 +3390,7 @@
         "parts": [
           "p4"
         ],
-        "order": 33
+        "order": 32
       }
     ],
     "features": [],
@@ -3506,7 +3448,7 @@
         "parts": [
           "p4"
         ],
-        "order": 73
+        "order": 72
       }
     ],
     "features": [],
@@ -3564,7 +3506,7 @@
         "parts": [
           "p4"
         ],
-        "order": 74
+        "order": 73
       }
     ],
     "features": [],
@@ -3622,7 +3564,7 @@
         "parts": [
           "p4"
         ],
-        "order": 75
+        "order": 74
       }
     ],
     "features": [],
@@ -3680,7 +3622,7 @@
         "parts": [
           "p4"
         ],
-        "order": 76
+        "order": 75
       }
     ],
     "features": [],
@@ -3738,7 +3680,7 @@
         "parts": [
           "p4"
         ],
-        "order": 77
+        "order": 76
       }
     ],
     "features": [],
@@ -3796,7 +3738,7 @@
         "parts": [
           "p4"
         ],
-        "order": 78
+        "order": 77
       }
     ],
     "features": [],
@@ -3854,7 +3796,7 @@
         "parts": [
           "p4"
         ],
-        "order": 79
+        "order": 78
       }
     ],
     "features": [],
@@ -3912,7 +3854,7 @@
         "parts": [
           "p4"
         ],
-        "order": 80
+        "order": 79
       }
     ],
     "features": [],
@@ -3970,7 +3912,7 @@
         "parts": [
           "p4"
         ],
-        "order": 81
+        "order": 80
       }
     ],
     "features": [],
@@ -4030,7 +3972,7 @@
         "parts": [
           "p9"
         ],
-        "order": 61
+        "order": 60
       }
     ],
     "features": [],
@@ -4090,7 +4032,7 @@
         "parts": [
           "p9"
         ],
-        "order": 62
+        "order": 61
       }
     ],
     "features": [],
@@ -4150,7 +4092,7 @@
         "parts": [
           "p9"
         ],
-        "order": 63
+        "order": 62
       }
     ],
     "features": [],
@@ -4212,7 +4154,7 @@
         "parts": [
           "p9"
         ],
-        "order": 64
+        "order": 63
       }
     ],
     "features": [],
@@ -4274,7 +4216,7 @@
         "parts": [
           "p9"
         ],
-        "order": 65
+        "order": 64
       }
     ],
     "features": [],
@@ -4336,7 +4278,7 @@
         "parts": [
           "p9"
         ],
-        "order": 68
+        "order": 67
       }
     ],
     "features": [],
@@ -4398,7 +4340,7 @@
         "parts": [
           "p9"
         ],
-        "order": 69
+        "order": 68
       }
     ],
     "features": [],
@@ -4460,7 +4402,7 @@
         "parts": [
           "p9"
         ],
-        "order": 70
+        "order": 69
       }
     ],
     "features": [],
@@ -4522,7 +4464,7 @@
         "parts": [
           "p9"
         ],
-        "order": 71
+        "order": 70
       }
     ],
     "features": [],
@@ -4584,7 +4526,7 @@
         "parts": [
           "p9"
         ],
-        "order": 72
+        "order": 71
       }
     ],
     "features": [],
@@ -4644,7 +4586,7 @@
         "parts": [
           "p13"
         ],
-        "order": 34
+        "order": 33
       }
     ],
     "features": [
@@ -4706,7 +4648,7 @@
         "parts": [
           "p13"
         ],
-        "order": 35
+        "order": 34
       }
     ],
     "features": [
@@ -4768,7 +4710,7 @@
         "parts": [
           "p13"
         ],
-        "order": 36
+        "order": 35
       }
     ],
     "features": [
@@ -4830,7 +4772,7 @@
         "parts": [
           "p13"
         ],
-        "order": 37
+        "order": 36
       }
     ],
     "features": [
@@ -4892,7 +4834,7 @@
         "parts": [
           "p13"
         ],
-        "order": 38
+        "order": 37
       }
     ],
     "features": [
@@ -4954,7 +4896,7 @@
         "parts": [
           "p13"
         ],
-        "order": 39
+        "order": 38
       }
     ],
     "features": [
@@ -5016,7 +4958,7 @@
         "parts": [
           "p13"
         ],
-        "order": 40
+        "order": 39
       }
     ],
     "features": [
@@ -5078,7 +5020,7 @@
         "parts": [
           "p13"
         ],
-        "order": 41
+        "order": 40
       }
     ],
     "features": [
@@ -5140,7 +5082,7 @@
         "parts": [
           "p13"
         ],
-        "order": 42
+        "order": 41
       }
     ],
     "features": [
@@ -5202,7 +5144,7 @@
         "parts": [
           "p13"
         ],
-        "order": 43
+        "order": 42
       }
     ],
     "features": [
@@ -5264,7 +5206,7 @@
         "parts": [
           "p13"
         ],
-        "order": 44
+        "order": 43
       }
     ],
     "features": [
@@ -5326,7 +5268,7 @@
         "parts": [
           "p13"
         ],
-        "order": 45
+        "order": 44
       }
     ],
     "features": [
@@ -5388,7 +5330,7 @@
         "parts": [
           "p13"
         ],
-        "order": 46
+        "order": 45
       }
     ],
     "features": [
@@ -5450,7 +5392,7 @@
         "parts": [
           "p13"
         ],
-        "order": 47
+        "order": 46
       }
     ],
     "features": [
@@ -5512,7 +5454,7 @@
         "parts": [
           "p13"
         ],
-        "order": 48
+        "order": 47
       }
     ],
     "features": [
@@ -5574,7 +5516,7 @@
         "parts": [
           "p13"
         ],
-        "order": 49
+        "order": 48
       }
     ],
     "features": [
