@@ -1,4 +1,4 @@
-export const ioStandards = ['0.1', '0.2']
+export const ioStandards = ['0.1', '0.2', '0.3']
 
 export const types = {
   'full-width': 'Full-width', 'gallery-poster': 'Gallery Poster', 'inset-image': 'Inset Image',
